@@ -1,0 +1,49 @@
+.quote {
+  padding-top: clamp(40px, 6vw, 96px);
+}
+
+.quote__fig {
+  position: relative;
+  display: grid;
+  gap: 40px;
+  max-width: 1120px;
+  padding-left: clamp(0px, 9vw, 140px);
+}
+
+.quote__mark {
+  position: absolute;
+  left: 0;
+  top: -0.12em;
+  color: var(--sun);
+  font-size: clamp(6rem, 13vw, 13rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.quote__text p {
+  color: var(--fg);
+  font-size: clamp(1.7rem, 3.5vw, 3.4rem);
+  font-weight: 600;
+  font-stretch: 106%;
+  letter-spacing: -0.03em;
+  line-height: 1.16;
+}
+
+.quote__by {
+  display: grid;
+  gap: 2px;
+  padding-left: 22px;
+  border-left: 3px solid var(--sun);
+  color: var(--muted);
+}
+
+.quote__name {
+  color: var(--fg);
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .quote__fig {
+    padding-top: 80px;
+  }
+}

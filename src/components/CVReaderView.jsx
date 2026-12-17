@@ -1,58 +1,58 @@
-import React, { useRef, useEffect } from 'react';
+import { useRef } from 'react';
 
 /* ═══════════════════════════════════════════════════════════
    THEME TOKENS — dark & light palettes
    ═══════════════════════════════════════════════════════════ */
 const themes = {
     dark: {
-        bg: 'rgba(10,10,14,0.95)',
+        bg: '#0a1c17',
         name: '#FFFFFF',
-        heading: '#F2EEE8',
-        accent: '#bea98e',
-        accentStrong: '#D4AF80',
-        body: 'rgba(250,250,250,0.6)',
-        bodyStrong: 'rgba(250,250,250,0.8)',
-        muted: 'rgba(250,250,250,0.35)',
-        contactText: 'rgba(250,250,250,0.5)',
-        border: 'rgba(190,169,142,0.15)',
-        borderMed: 'rgba(190,169,142,0.2)',
-        tagBg: 'rgba(190,169,142,0.06)',
-        tagBorder: 'rgba(190,169,142,0.15)',
-        tagText: 'rgba(250,250,250,0.7)',
-        badgeBg: 'rgba(190,169,142,0.1)',
-        refBg: 'rgba(190,169,142,0.04)',
-        refBorder: 'rgba(190,169,142,0.12)',
-        refAccent: 'rgba(190,169,142,0.4)',
-        dotShadow: '0 0 0 3px rgba(190,169,142,0.15), 0 0 12px rgba(190,169,142,0.2)',
-        bulletDot: 'rgba(190,169,142,0.4)',
-        divider: 'linear-gradient(90deg, transparent, rgba(190,169,142,0.3), transparent)',
-        iconBg: 'rgba(190,169,142,0.1)',
-        scrollThumb: 'rgba(190,169,142,0.25)',
+        heading: '#e8efe9',
+        accent: '#6fd7a8',
+        accentStrong: '#6fd7a8',
+        body: '#a9bcb2',
+        bodyStrong: '#e8efe9',
+        muted: '#81988d',
+        contactText: '#a9bcb2',
+        border: 'rgba(232,239,233,0.14)',
+        borderMed: 'rgba(232,239,233,0.2)',
+        tagBg: 'rgba(232,239,233,0.05)',
+        tagBorder: 'rgba(232,239,233,0.14)',
+        tagText: '#E2E5EC',
+        badgeBg: 'rgba(111,215,168,0.14)',
+        refBg: 'rgba(232,239,233,0.04)',
+        refBorder: 'rgba(232,239,233,0.12)',
+        refAccent: '#6fd7a8',
+        dotShadow: '0 0 0 3px rgba(111,215,168,0.2)',
+        bulletDot: 'rgba(232,239,233,0.4)',
+        divider: 'linear-gradient(90deg, transparent, rgba(232,239,233,0.25), transparent)',
+        iconBg: 'rgba(232,239,233,0.08)',
+        scrollThumb: 'rgba(232,239,233,0.25)',
     },
     light: {
         bg: '#FFFFFF',
-        name: '#1a1828',
-        heading: '#1a1828',
-        accent: '#8a6d30',
-        accentStrong: '#8a6d30',
-        body: '#3d3555',
-        bodyStrong: '#1a1828',
-        muted: '#5c5470',
-        contactText: '#5c5470',
-        border: '#d4c8a8',
-        borderMed: '#c9b88a',
-        tagBg: '#f7f2e8',
-        tagBorder: '#d4c8a8',
-        tagText: '#3d3555',
-        badgeBg: '#e8dfc8',
-        refBg: '#f5f0e5',
-        refBorder: '#d4c8a8',
-        refAccent: '#c9b88a',
-        dotShadow: '0 0 0 3px rgba(138,109,48,0.12)',
-        bulletDot: 'rgba(138,109,48,0.35)',
-        divider: 'linear-gradient(90deg, transparent, #c9b88a, transparent)',
-        iconBg: '#e2d9c5',
-        scrollThumb: 'rgba(138,109,48,0.25)',
+        name: '#141B33',
+        heading: '#141B33',
+        accent: '#006A4E',
+        accentStrong: '#006A4E',
+        body: '#4A5268',
+        bodyStrong: '#141B33',
+        muted: '#7B8296',
+        contactText: '#4A5268',
+        border: '#DCDFE6',
+        borderMed: '#C9CED9',
+        tagBg: '#e8efe9',
+        tagBorder: '#DCDFE6',
+        tagText: '#222A45',
+        badgeBg: '#E3F0EB',
+        refBg: '#e8efe9',
+        refBorder: '#DCDFE6',
+        refAccent: '#006A4E',
+        dotShadow: '0 0 0 3px rgba(0,106,78,0.12)',
+        bulletDot: 'rgba(20,27,51,0.35)',
+        divider: 'linear-gradient(90deg, transparent, #C9CED9, transparent)',
+        iconBg: '#E8EBF0',
+        scrollThumb: 'rgba(20,27,51,0.2)',
     },
 };
 
@@ -70,9 +70,9 @@ const SectionHead = ({ icon, title, t }) => (
             fontSize: '0.7rem', color: t.accent, flexShrink: 0,
         }}>{icon}</span>
         <span style={{
-            fontFamily: 'var(--font-body, Inter, sans-serif)',
-            fontSize: '0.68rem', fontWeight: 700,
-            letterSpacing: '0.2em', textTransform: 'uppercase',
+            fontFamily: 'var(--font-text)',
+            fontSize: '0.95rem', fontWeight: 700,
+            letterSpacing: '0',
             color: t.accent,
         }}>{title}</span>
     </div>
@@ -85,7 +85,7 @@ const SkillTag = ({ label, t }) => (
         background: t.tagBg, border: `1px solid ${t.tagBorder}`,
         borderRadius: '6px', padding: '0.4rem 0.75rem',
         fontSize: '0.78rem', fontWeight: 500, color: t.tagText,
-        fontFamily: 'var(--font-body, Inter, sans-serif)',
+        fontFamily: 'var(--font-text)',
     }}>
         <span style={{
             width: 3, height: 12, borderRadius: 2,
@@ -108,7 +108,7 @@ const JobCard = ({ role, company, period, project, bullets, t }) => (
             paddingLeft: '1.5rem', marginLeft: 0,
         }}>
             <h3 style={{
-                fontFamily: "'Outfit', sans-serif",
+                fontFamily: 'var(--font-display)',
                 fontSize: '1.05rem', fontWeight: 700,
                 color: t.heading, margin: 0, lineHeight: 1.3,
             }}>{role}</h3>
@@ -117,7 +117,7 @@ const JobCard = ({ role, company, period, project, bullets, t }) => (
                 gap: '0.25rem', marginTop: '0.35rem', marginBottom: '0.5rem',
                 fontSize: '0.75rem', fontWeight: 600, color: t.accent,
                 letterSpacing: '0.04em',
-                fontFamily: 'var(--font-body, Inter, sans-serif)',
+                fontFamily: 'var(--font-text)',
             }}>
                 <span>{company}</span>
                 <span>{period}</span>
@@ -128,7 +128,7 @@ const JobCard = ({ role, company, period, project, bullets, t }) => (
                     color: t.accentStrong, fontSize: '0.7rem',
                     padding: '0.2rem 0.7rem', borderRadius: '100px',
                     fontWeight: 700, letterSpacing: '0.04em', marginBottom: '0.6rem',
-                    fontFamily: 'var(--font-body, Inter, sans-serif)',
+                    fontFamily: 'var(--font-text)',
                 }}>{project}</span>
             )}
             <ul style={{ margin: 0, paddingLeft: '1.1rem', listStyleType: 'none' }}>
@@ -137,7 +137,7 @@ const JobCard = ({ role, company, period, project, bullets, t }) => (
                         fontSize: '0.85rem', color: t.body,
                         marginBottom: '0.35rem', lineHeight: 1.6,
                         position: 'relative', paddingLeft: '0.75rem',
-                        fontFamily: 'var(--font-body, Inter, sans-serif)',
+                        fontFamily: 'var(--font-text)',
                     }}>
                         <span style={{
                             position: 'absolute', left: -8, top: '0.55em',
@@ -158,16 +158,16 @@ const EduBlock = ({ degree, school, year, t }) => (
         <strong style={{
             display: 'block', color: t.heading,
             fontSize: '0.88rem', fontWeight: 600,
-            fontFamily: "'Outfit', sans-serif",
+            fontFamily: 'var(--font-display)',
         }}>{degree}</strong>
         <span style={{
             fontSize: '0.8rem', color: t.body,
-            fontFamily: 'var(--font-body, Inter, sans-serif)',
+            fontFamily: 'var(--font-text)',
         }}>{school}</span>
         <span style={{
             display: 'block', fontSize: '0.72rem',
             color: t.muted, marginTop: '0.15rem',
-            fontFamily: 'var(--font-body, Inter, sans-serif)',
+            fontFamily: 'var(--font-text)',
         }}>{year}</span>
     </div>
 );
@@ -210,28 +210,27 @@ export const CVReaderView = ({ isDark = true }) => {
                 {/* ── Header ── */}
                 <header style={{ marginBottom: '2.5rem', textAlign: 'center' }}>
                     <h1 style={{
-                        fontFamily: "'Outfit', sans-serif",
+                        fontFamily: 'var(--font-display)',
                         fontSize: 'clamp(1.6rem, 4vw, 2.2rem)',
                         fontWeight: 700, color: t.name,
-                        textTransform: 'uppercase',
-                        letterSpacing: '0.05em',
+                        letterSpacing: '-0.03em',
                         margin: 0, lineHeight: 1.1,
                         transition: 'color 0.4s ease',
                     }}>Md. Abdur Rahim</h1>
                     <div style={{
-                        fontSize: '0.7rem', color: t.accent,
-                        fontWeight: 600, marginTop: '0.6rem',
-                        textTransform: 'uppercase', letterSpacing: '0.22em',
-                        fontFamily: 'var(--font-body, Inter, sans-serif)',
+                        fontSize: '0.95rem', color: t.accent,
+                        fontWeight: 700, marginTop: '0.6rem',
+                        letterSpacing: '0',
+                        fontFamily: 'var(--font-text)',
                         transition: 'color 0.4s ease',
-                    }}>Project Coordinator | Support Manager</div>
+                    }}>Project Coordinator</div>
 
                     <div style={{
                         display: 'flex', flexWrap: 'wrap',
                         justifyContent: 'center', gap: '0.6rem 1.2rem',
                         marginTop: '1.2rem', fontSize: '0.78rem',
                         color: t.contactText,
-                        fontFamily: 'var(--font-body, Inter, sans-serif)',
+                        fontFamily: 'var(--font-text)',
                         transition: 'color 0.4s ease',
                     }}>
                         {[
@@ -266,10 +265,10 @@ export const CVReaderView = ({ isDark = true }) => {
                     <p style={{
                         fontSize: '0.88rem', color: t.body,
                         lineHeight: 1.8, margin: 0,
-                        fontFamily: 'var(--font-body, Inter, sans-serif)',
+                        fontFamily: 'var(--font-text)',
                         transition: 'color 0.4s ease',
                     }}>
-                        IT professional with over 4 years of experience leading cross-functional teams.
+                        IT professional with over 5 years of experience leading cross-functional teams.
                         Currently managing the national <strong style={{ color: t.accentStrong }}>myGov ITSM Project</strong>,
                         focusing on system implementation, mitigating risks, and enforcing SLAs.
                         Looking to bring this technical leadership to a role focused on complete project
@@ -338,7 +337,7 @@ export const CVReaderView = ({ isDark = true }) => {
                         borderLeft: `3px solid ${t.refAccent}`,
                         borderRadius: '8px', padding: '1rem 1.25rem',
                         fontSize: '0.85rem', lineHeight: 1.6, color: t.body,
-                        fontFamily: 'var(--font-body, Inter, sans-serif)',
+                        fontFamily: 'var(--font-text)',
                         transition: 'all 0.4s ease',
                     }}>
                         <strong style={{ color: t.heading }}>{`Md. Moniruzzaman, PMP`}</strong><br />

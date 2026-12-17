@@ -5,78 +5,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CV - Md. Abdur Rahim | Project Coordinator</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <meta name="description"
-        content="Professional CV of Md. Abdur Rahim - Project Coordinator & Support Manager. Experienced in Project Management, Stakeholder Management, and Business Analysis.">
+        content="Professional CV of Md. Abdur Rahim - Project Coordinator. Experienced in Project Management, Stakeholder Management, and Business Analysis.">
+    <meta name="theme-color" content="#1f2643">
+
+
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f2643'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23a3baea' text-anchor='middle'%3EAR%3C/text%3E%3C/svg%3E">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
-
-        /* ═══════════════════════════════════════════════════
-           LIGHT MODE — default, print-friendly
-           All values are solid (no rgba transparency)
-           so they render perfectly on paper
-        ═══════════════════════════════════════════════════ */
+        /*
+         * Palette is taken from the portrait itself:
+         * suit navy (sidebar), tie-stripe blue (accent), studio-backdrop grey (tints).
+         */
         :root {
-            --primary: #1a1828;
-            /* Deep navy — crisp on print */
-            --accent: #8a6d30;
-            /* Rich dark gold — visible on white */
-            --accent-light: #b8935a;
-            /* Lighter gold for hover/links */
-            --text-dark: #1a1828;
-            --text-light: #5c5470;
-            --text-body: #3d3555;
-            --sidebar-bg: #ede8df;
-            /* Warm parchment — distinct from page */
-            --sidebar-border: #c9b88a;
-            /* Solid warm gold border */
-            --border-color: #d4c8a8;
-            /* Solid warm border */
-            --page-bg: #ffffff;
-            --tag-bg: #f7f2e8;
-            --badge-bg: #e8dfc8;
-            --badge-text: #6b5020;
-            --ref-bg: #f5f0e5;
-            --card-shadow: 0 0 0 1px rgba(0, 0, 0, 0.05), 0 30px 60px rgba(0, 0, 0, 0.12);
-            --body-bg: transparent;
-            --icon-bg: #e2d9c5;
-            --name-color: #1a1828;
-            --hr-color: #c9b88a;
+            --suit: #1f2643;
+            --ink: #19203a;
+            --slate: #434d66;
+            --muted: #6b7489;
+            --tie: #3a5fae;
+            --paper: #ffffff;
+            --backdrop: #eef0f5;
+            --rule: #dfe3eb;
+            --canvas: #e3e6ed;
+            --shadow: 0 1px 2px rgba(25, 32, 58, 0.06), 0 24px 60px rgba(25, 32, 58, 0.16);
+
+            /* sidebar text, on the suit navy */
+            --sb-title: #ffffff;
+            --sb-text: #eef1f8;
+            --sb-muted: #aeb6cc;
+            --sb-accent: #a3baea;
+            --sb-rule: rgba(255, 255, 255, 0.14);
+
+            --serif: 'Cormorant Garamond', 'Georgia', serif;
+            --sans: 'Manrope', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
         }
 
-        /* ═══════════════════════════════════════════════════
-           DARK MODE — matches portfolio aesthetic
-        ═══════════════════════════════════════════════════ */
         body.dark-mode {
-            --primary: #F5F0E8;
-            /* Warm white — softer than pure white */
-            --accent: #D4AF80;
-            /* Portfolio gold */
-            --accent-light: #e8c99a;
-            --text-dark: #F2EEE8;
-            --text-light: #C8C2BC;
-            --text-body: #EAE4DC;
-            /* Lightened body text */
-            --sidebar-bg: #070712;
-            /* Deeper than page — creates sidebar depth */
-            --sidebar-border: rgba(212, 175, 128, 0.35);
-            --border-color: rgba(212, 175, 128, 0.2);
-            --page-bg: #0e0e16;
-            /* Lightened slightly to float over the dark modal background */
-            --tag-bg: rgba(212, 175, 128, 0.07);
-            --badge-bg: rgba(212, 175, 128, 0.13);
-            --badge-text: #D4AF80;
-            --ref-bg: rgba(212, 175, 128, 0.05);
-            --card-shadow: 0 0 0 1px rgba(212, 175, 128, 0.15), 0 40px 100px rgba(0, 0, 0, 0.9);
-            --body-bg: transparent;
-            /* Portfolio outermost bg */
-            --icon-bg: rgba(212, 175, 128, 0.12);
-            --name-color: #FFFFFF;
-            /* Pure white name */
-            --hr-color: rgba(212, 175, 128, 0.3);
+            --ink: #eef1f8;
+            --slate: #c5cbda;
+            --muted: #959db4;
+            --tie: #a3baea;
+            --paper: #141a2f;
+            --backdrop: rgba(255, 255, 255, 0.05);
+            --rule: rgba(255, 255, 255, 0.11);
+            --canvas: #0b1020;
+            --shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 30px 80px rgba(0, 0, 0, 0.6);
         }
 
-        /* ── BASE ─────────────────────────────────────────── */
         *,
         *::before,
         *::after {
@@ -85,413 +68,473 @@
             print-color-adjust: exact;
         }
 
-        /* Premium Modern Scrollbar */
         html {
             scrollbar-width: thin;
-            scrollbar-color: rgba(212, 175, 128, 0.25) transparent;
-            /* Dark gold, highly transparent */
-        }
-
-        ::-webkit-scrollbar {
-            width: 4px;
-            /* Ultra thin */
-            height: 4px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: rgba(212, 175, 128, 0.3);
-            /* Subtle gold */
-            border-radius: 10px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: rgba(212, 175, 128, 0.8);
-            /* Stronger gold on hover */
+            scrollbar-color: rgba(58, 95, 174, 0.35) transparent;
         }
 
         body {
-            background: var(--body-bg);
-            font-family: 'Raleway', sans-serif;
             margin: 0;
-            padding: 10px 0;
+            padding: 16px 0;
             display: flex;
             justify-content: center;
-            transition: background 0.4s ease;
-        }
-
-        .cv-page {
-            width: 99%;
-            /* min-height: 297mm; */
-            background: var(--page-bg);
-            display: grid;
-            grid-template-columns: 31% 69%;
-            box-shadow: var(--card-shadow);
-            transition: background 0.4s ease, box-shadow 0.4s ease;
-        }
-
-        /* ── SIDEBAR ───────────────────────────────────────── */
-        .sidebar {
-            background: var(--sidebar-bg);
-            padding: 48px 20px 34px 22px;
-            border-right: 2px solid var(--sidebar-border);
-            color: var(--primary);
-            transition: background 0.4s ease, border-color 0.4s ease;
-        }
-
-        .profile-img-container {
-            width: 120px;
-            height: 120px;
-            margin: 0 auto 24px;
-            border-radius: 50%;
-            overflow: hidden;
-            border: 2px solid var(--accent);
-            outline: 4px solid var(--icon-bg);
-            outline-offset: 2px;
-        }
-
-        .profile-img-container img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .sidebar-section {
-            margin-bottom: 20px;
-        }
-
-        .sidebar-title {
-            font-family: 'Raleway', sans-serif;
-            font-size: 9.5px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.22em;
-            color: var(--accent);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin-bottom: 12px;
-            padding-bottom: 7px;
-            border-bottom: 1px solid var(--border-color);
-            transition: color 0.4s ease, border-color 0.4s ease;
-        }
-
-        .sidebar-title i {
-            background: var(--icon-bg);
-            color: var(--accent);
-            width: 22px;
-            height: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            font-size: 9.5px;
-            flex-shrink: 0;
-            transition: background 0.4s ease;
-        }
-
-        .contact-item {
-            display: flex;
             align-items: flex-start;
-            margin-bottom: 9px;
-            font-size: 11.5px;
-            color: var(--text-dark);
-            line-height: 1.5;
-            transition: color 0.4s ease;
+            background: transparent;
+            color: var(--slate);
+            font-family: var(--sans);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            transition: background-color 0.35s ease;
         }
 
-        .contact-item a {
+        a {
             color: inherit;
             text-decoration: none;
         }
 
-        .contact-item a:hover {
-            color: var(--accent);
+        a:hover {
+            text-decoration: underline;
+            text-underline-offset: 2px;
         }
 
-        .contact-item i {
-            color: var(--accent);
-            width: 17px;
-            margin-top: 2px;
-            flex-shrink: 0;
-            font-size: 11px;
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--tie);
+            outline-offset: 2px;
+            border-radius: 3px;
         }
 
-        /* MOBILE VCARD */
-        .mobile-vcard-btn {
-            display: none;
-            margin-top: 6px;
-            margin-bottom: 10px;
-        }
-
-        .mobile-vcard-btn a {
-            display: inline-block;
-            background: var(--accent);
-            color: #ffffff;
-            padding: 5px 14px;
-            border-radius: 50px;
-            font-weight: 600;
-            font-size: 11px;
-            text-decoration: none;
-        }
-
-        .skill-tag {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: var(--tag-bg);
-            border: 1px solid var(--border-color);
-            padding: 6px 10px;
-            margin-bottom: 6px;
-            border-radius: 4px;
-            font-size: 11px;
-            font-weight: 500;
-            color: var(--text-dark);
-            letter-spacing: 0.02em;
-            transition: background 0.4s ease, border-color 0.4s ease, color 0.4s ease;
-        }
-
-        .skill-tag::before {
-            content: '';
-            display: inline-block;
-            width: 3px;
-            height: 12px;
-            background: var(--accent);
-            border-radius: 2px;
-            flex-shrink: 0;
-        }
-
-        .info-block {
-            font-size: 11.5px;
-            line-height: 1.65;
-            margin-bottom: 12px;
-            color: var(--text-body);
-        }
-
-        .info-block strong {
-            display: block;
-            color: var(--primary);
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 1px;
-        }
-
-        /* ── MAIN CONTENT ─────────────────────────────────── */
-        .main-content {
-            padding: 48px 34px 34px 30px;
-        }
-
-        .header {
-            padding-bottom: 16px;
-            position: relative;
-        }
-
-        /* Gold underline bar beneath the name block */
-        .header::after {
-            content: '';
-            display: block;
-            height: 1px;
-            background: var(--hr-color);
-            margin-top: 14px;
-            transition: background 0.4s ease;
-        }
-
-        .name {
-            font-family: 'Outfit', sans-serif;
-            font-size: 27px;
-            font-weight: 700;
-            color: var(--name-color);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
+        h1,
+        h2,
+        h3 {
             margin: 0;
-            line-height: 1.1;
-            transition: color 0.4s ease;
         }
 
-        .designation {
-            font-family: 'Raleway', sans-serif;
-            font-size: 10.5px;
-            color: var(--accent);
-            font-weight: 600;
-            margin-top: 8px;
-            text-transform: uppercase;
-            letter-spacing: 0.22em;
-            transition: color 0.4s ease;
+        ul {
+            margin: 0;
         }
 
-        .summary {
-            font-size: 12px;
-            color: var(--text-body);
-            line-height: 1.75;
-            text-align: justify;
-            margin-bottom: 16px;
-            transition: color 0.4s ease;
+        /* ---------- Page ---------- */
+
+        .cv-page {
+            width: 210mm;
+            max-width: calc(100% - 24px);
+            min-height: 297mm;
+            display: grid;
+            grid-template-columns: 68mm 1fr;
+            background: var(--paper);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: background-color 0.35s ease, box-shadow 0.35s ease;
         }
 
-        .section-title {
+        /* ---------- Sidebar ---------- */
+
+        .sidebar {
+            background: var(--suit);
+            color: var(--sb-text);
             display: flex;
-            align-items: center;
-            gap: 10px;
-            margin-bottom: 12px;
-            padding: 6px 0;
-            border-bottom: 1px solid var(--border-color);
-            transition: border-color 0.4s ease;
+            flex-direction: column;
+            padding-bottom: 24px;
         }
 
-        .section-title i {
-            background: var(--icon-bg);
-            color: var(--accent);
-            width: 22px;
-            height: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border-radius: 50%;
-            font-size: 9.5px;
-            flex-shrink: 0;
-            transition: background 0.4s ease;
-        }
-
-        .section-title-text {
-            font-family: 'Raleway', sans-serif;
-            font-size: 9.5px;
-            font-weight: 700;
-            text-transform: uppercase;
-            letter-spacing: 0.2em;
-            color: var(--accent);
-            transition: color 0.4s ease;
-        }
-
-        /* ── TIMELINE ──────────────────────────────────────── */
-        .job-card {
-            margin-bottom: 14px;
-        }
-
-        .job-content {
-            border-left: 1px solid var(--border-color);
-            padding-left: 16px;
-            margin-left: 3px;
-            margin-top: 4px;
-            transition: border-color 0.4s ease;
-        }
-
-        .job-role {
-            font-family: 'Outfit', sans-serif;
-            font-size: 14px;
-            font-weight: 700;
-            color: var(--primary);
+        .portrait {
             position: relative;
-            padding-left: 20px;
-            line-height: 1.3;
-            transition: color 0.4s ease;
+            aspect-ratio: 720 / 830;
+            overflow: hidden;
+            background: #9a9ba3;
         }
 
-        /* Timeline dot with ring glow in dark mode */
-        .job-role::before {
+        .portrait img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: 50% 15%;
+        }
+
+        /* the suit melts into the sidebar */
+        .portrait::after {
             content: '';
             position: absolute;
-            left: -2px;
-            top: 5px;
-            width: 7px;
-            height: 7px;
-            border-radius: 50%;
-            background: var(--accent);
-        }
-
-        body.dark-mode .job-role::before {
-            box-shadow: 0 0 0 2px rgba(212, 175, 128, 0.2), 0 0 8px rgba(212, 175, 128, 0.35);
-        }
-
-        .job-details {
-            display: flex;
-            justify-content: space-between;
-            font-size: 10.5px;
-            font-weight: 600;
-            color: var(--accent);
-            margin: 4px 0 6px;
-            letter-spacing: 0.04em;
-            transition: color 0.4s ease;
-        }
-
-        .project-badge {
-            display: inline-block;
-            background: var(--badge-bg);
-            color: var(--badge-text);
-            font-size: 10px;
-            padding: 2px 10px;
-            border-radius: 100px;
-            font-weight: 700;
-            margin-bottom: 6px;
-            letter-spacing: 0.04em;
-            transition: background 0.4s ease, color 0.4s ease;
-        }
-
-        .job-desc ul {
-            margin: 0;
-            padding-left: 16px;
-        }
-
-        .job-desc li {
-            font-size: 11.5px;
-            color: var(--text-body);
-            margin-bottom: 3px;
-            line-height: 1.55;
-            text-align: justify;
-            transition: color 0.4s ease;
-        }
-
-        /* ── REFERENCE ─────────────────────────────────────── */
-        .reference-card {
-            background: var(--ref-bg);
-            padding: 12px 15px;
-            border-radius: 5px;
-            border: 1px solid var(--border-color);
-            border-left: 3px solid var(--accent);
-            font-size: 12px;
-            color: var(--text-body);
-            line-height: 1.55;
-            transition: background 0.4s ease, border-color 0.4s ease, color 0.4s ease;
-        }
-
-        .reference-card strong {
-            color: var(--primary);
-            font-weight: 700;
-        }
-
-        .reference-card a {
-            color: var(--accent-light);
-            font-weight: 500;
-            text-decoration: none;
-        }
-
-        .reference-section {
-            margin-top: 16px;
-            page-break-inside: avoid;
-        }
-
-        /* ── QR CODE ───────────────────────────────────────── */
-        .qr-code-container {
-            text-align: center;
-            margin-top: 16px;
-        }
-
-        .qr-code-container img {
-            width: 76px;
-            height: 76px;
-            padding: 3px;
-            background: #ffffff;
-            border: 1px solid var(--border-color);
-            border-radius: 3px;
+            inset: 0;
+            background: linear-gradient(180deg,
+                    rgba(31, 38, 67, 0) 62%,
+                    rgba(31, 38, 67, 0.62) 84%,
+                    var(--suit) 100%);
         }
 
         .mobile-header {
             display: none;
         }
 
-        /* ── MOBILE ──────────────────────────────────────────── */
+        .side-section {
+            padding: 0 22px 0 24px;
+            margin-top: 28px;
+        }
+
+        .contact-section {
+            margin-top: -6px;
+            position: relative;
+        }
+
+        .side-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 11px;
+            font-family: var(--serif);
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1;
+            color: var(--sb-title);
+        }
+
+        .side-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--sb-rule);
+        }
+
+        .contact-item {
+            display: grid;
+            grid-template-columns: 15px 1fr;
+            gap: 9px;
+            margin-bottom: 8px;
+            font-size: 11px;
+            line-height: 1.45;
+            color: var(--sb-text);
+            overflow-wrap: anywhere;
+        }
+
+        .contact-item i {
+            margin-top: 2px;
+            font-size: 10.5px;
+            text-align: center;
+            color: var(--sb-accent);
+        }
+
+        .mobile-vcard-btn {
+            display: none;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skill-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 6px 0;
+            font-size: 11px;
+            font-weight: 500;
+            color: var(--sb-text);
+            border-bottom: 1px solid var(--sb-rule);
+        }
+
+        .skill-list li:last-child {
+            border-bottom: 0;
+        }
+
+        .skill-list li::before {
+            content: '';
+            width: 5px;
+            height: 5px;
+            border-radius: 1px;
+            background: var(--sb-accent);
+            flex-shrink: 0;
+        }
+
+        .edu {
+            display: grid;
+            grid-template-columns: 32px 1fr;
+            gap: 0 8px;
+            margin-bottom: 13px;
+            font-size: 11px;
+            line-height: 1.45;
+        }
+
+        .edu:last-child {
+            margin-bottom: 0;
+        }
+
+        .edu-year {
+            padding-top: 1px;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: var(--sb-accent);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .edu-degree {
+            display: block;
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--sb-title);
+        }
+
+        .edu-school {
+            color: var(--sb-muted);
+        }
+
+        .qr-row {
+            margin-top: auto;
+            padding-top: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .qr-tile {
+            width: 70px;
+            height: 70px;
+            padding: 5px;
+            flex-shrink: 0;
+            background: #ffffff;
+            border-radius: 6px;
+        }
+
+        .qr-svg {
+            display: block;
+            width: 100%;
+            height: 100%;
+            shape-rendering: crispEdges;
+        }
+
+        .qr-caption {
+            font-size: 10.5px;
+            line-height: 1.45;
+            color: var(--sb-muted);
+        }
+
+        .qr-caption strong {
+            display: block;
+            color: var(--sb-text);
+            font-weight: 600;
+        }
+
+        /* ---------- Main column ---------- */
+
+        .main-content {
+            padding: 46px 38px 34px 34px;
+        }
+
+        .name {
+            font-family: var(--serif);
+            font-size: 46px;
+            font-weight: 600;
+            line-height: 0.95;
+            letter-spacing: -0.005em;
+            color: var(--ink);
+        }
+
+        .designation {
+            margin-top: 10px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.01em;
+            color: var(--tie);
+        }
+
+        .summary {
+            margin: 18px 0 24px;
+            padding-top: 18px;
+            border-top: 1px solid var(--rule);
+            font-size: 12px;
+            line-height: 1.7;
+            color: var(--slate);
+            text-wrap: pretty;
+        }
+
+        .summary strong {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-family: var(--serif);
+            font-size: 22px;
+            font-weight: 600;
+            line-height: 1;
+            color: var(--ink);
+        }
+
+        .section-title::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: var(--rule);
+        }
+
+        /* Experience timeline: filled node = current role */
+        .job {
+            position: relative;
+            padding: 0 0 16px 24px;
+        }
+
+        .job::before {
+            content: '';
+            position: absolute;
+            left: 4px;
+            top: 9px;
+            bottom: -9px;
+            width: 1px;
+            background: var(--rule);
+        }
+
+        .job:last-of-type {
+            padding-bottom: 0;
+        }
+
+        .job:last-of-type::before {
+            display: none;
+        }
+
+        .job::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 4px;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            border: 1.5px solid var(--tie);
+            background: var(--paper);
+        }
+
+        .job.current::after {
+            background: var(--tie);
+            box-shadow: 0 0 0 3px rgba(58, 95, 174, 0.16);
+        }
+
+        .job-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 14px;
+        }
+
+        .job-role {
+            font-size: 13.5px;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--ink);
+        }
+
+        .job-dates {
+            flex-shrink: 0;
+            font-size: 10.5px;
+            font-weight: 600;
+            color: var(--muted);
+            white-space: nowrap;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .job-org {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 4px 10px;
+            margin: 3px 0 8px;
+        }
+
+        .org-name {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--tie);
+        }
+
+        .project {
+            padding: 2px 8px;
+            font-size: 10px;
+            font-weight: 600;
+            line-height: 1.5;
+            color: var(--slate);
+            background: var(--backdrop);
+            border-radius: 4px;
+        }
+
+        .project span {
+            color: var(--muted);
+            font-weight: 500;
+        }
+
+        .job-desc ul {
+            padding-left: 15px;
+        }
+
+        .job-desc li {
+            margin-bottom: 4px;
+            font-size: 11.5px;
+            line-height: 1.58;
+            color: var(--slate);
+            text-wrap: pretty;
+        }
+
+        .job-desc li:last-child {
+            margin-bottom: 0;
+        }
+
+        .job-desc li::marker {
+            color: var(--tie);
+        }
+
+        .job-desc strong {
+            color: var(--ink);
+            font-weight: 700;
+        }
+
+        .reference-section {
+            margin-top: 24px;
+            break-inside: avoid;
+        }
+
+        .reference-card {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px 24px;
+            padding: 14px 16px;
+            background: var(--backdrop);
+            border-radius: 8px;
+            font-size: 11px;
+            line-height: 1.5;
+            color: var(--slate);
+            transition: background-color 0.35s ease;
+        }
+
+        .ref-name {
+            display: block;
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--ink);
+        }
+
+        .ref-contact {
+            display: grid;
+            gap: 2px;
+        }
+
+        .ref-contact i {
+            width: 14px;
+            margin-right: 5px;
+            font-size: 10px;
+            text-align: center;
+            color: var(--tie);
+        }
+
+
+        /* ---------- Phone & small tablet ---------- */
+
         @media screen and (max-width: 800px) {
             body {
                 padding: 0;
@@ -500,11 +543,12 @@
 
             .cv-page {
                 width: 100%;
-                box-shadow: none;
-                min-height: auto;
+                max-width: none;
+                min-height: 0;
                 display: flex;
                 flex-direction: column;
-                padding: 20px;
+                border-radius: 0;
+                box-shadow: none;
             }
 
             .sidebar,
@@ -512,90 +556,167 @@
                 display: contents;
             }
 
-            .profile-img-container {
+            .profile {
                 order: 1;
-                margin-top: 20px;
+                padding-bottom: 22px;
+                background: var(--suit);
+                color: var(--sb-text);
             }
 
-            .mobile-header {
-                order: 2;
-                text-align: center;
+            .portrait {
+                aspect-ratio: 720 / 780;
+                max-height: 72vh;
             }
 
-            .contact-section {
-                order: 3;
-                text-align: center;
-                border-bottom: 1px solid var(--border-color);
-                padding-bottom: 10px;
-                margin-bottom: 20px;
-            }
-
-            .contact-section .contact-item {
-                justify-content: center;
-            }
-
-            .summary {
-                order: 4;
-            }
-
-            .experience-section {
-                order: 5;
-                padding-bottom: 20px;
-            }
-
-            .skills-section {
-                order: 6;
-                margin-top: 10px;
-            }
-
-            .education-section {
-                order: 7;
-                margin-bottom: 0;
-            }
-
-            .reference-section {
-                order: 8;
+            .portrait::after {
+                background: linear-gradient(180deg,
+                        rgba(31, 38, 67, 0) 48%,
+                        rgba(31, 38, 67, 0.75) 80%,
+                        var(--suit) 100%);
             }
 
             .mobile-header {
                 display: block;
-                margin-bottom: 20px;
+                position: relative;
+                z-index: 1;
+                margin: -96px 22px 0;
             }
 
             .mobile-header .name {
-                font-size: 22px;
+                font-size: 38px;
+                color: #ffffff;
             }
 
             .mobile-header .designation {
-                font-size: 10px;
+                color: var(--sb-accent);
+            }
+
+            .contact-section {
+                margin-top: 24px;
+            }
+
+            .side-section {
+                padding: 0 22px;
             }
 
             .main-content .header {
                 display: none;
             }
 
-            .qr-code-container {
+            .summary {
+                order: 2;
+                margin: 0;
+                padding: 24px 22px;
+                border-top: 0;
+                font-size: 13px;
+            }
+
+            .experience-section {
+                order: 3;
+                padding: 0 22px;
+            }
+
+            .skills-section,
+            .education-section {
+                --sb-title: var(--ink);
+                --sb-text: var(--slate);
+                --sb-muted: var(--muted);
+                --sb-accent: var(--tie);
+                --sb-rule: var(--rule);
+                margin-top: 26px;
+            }
+
+            .skills-section .side-title,
+            .education-section .side-title {
+                font-size: 22px;
+            }
+
+            .skills-section {
+                order: 4;
+            }
+
+            .skill-list {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 6px;
+            }
+
+            .skill-list li {
+                padding: 5px 10px;
+                border: 0;
+                border-radius: 4px;
+                background: var(--backdrop);
+                font-size: 12px;
+            }
+
+            .skill-list li::before {
+                display: none;
+            }
+
+            .education-section {
+                order: 5;
+            }
+
+            .edu {
+                font-size: 12px;
+                grid-template-columns: 38px 1fr;
+            }
+
+            .edu-degree {
+                font-size: 12.5px;
+            }
+
+            .reference-section {
+                order: 6;
+                margin-top: 26px;
+                padding: 0 22px;
+            }
+
+            .qr-row {
                 display: none;
             }
 
             .mobile-vcard-btn {
-                display: block;
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                margin-top: 8px;
+                padding: 8px 16px;
+                border-radius: 999px;
+                background: #ffffff;
+                color: var(--suit);
+                font-size: 12px;
+                font-weight: 700;
             }
 
-            .summary,
-            .job-desc li,
-            .reference-card {
-                text-align: left;
+            .contact-item {
+                font-size: 12.5px;
             }
+
+            .job-role {
+                font-size: 14.5px;
+            }
+
+            .job-head {
+                flex-direction: column;
+                gap: 2px;
+            }
+
+            .job-desc li {
+                font-size: 13px;
+            }
+
+            .reference-card {
+                font-size: 12px;
+            }
+
         }
 
-        /* ══════════════════════════════════════════════════
-           PRINT — crisp, ink-efficient, professional
-           Forces all solid colors regardless of mode
-        ══════════════════════════════════════════════════ */
+        /* ---------- Print / PDF (always the light A4 layout) ---------- */
+
         @page {
-            margin: 0;
             size: A4;
+            margin: 0;
         }
 
         @media print {
@@ -603,273 +724,244 @@
                 transition: none !important;
             }
 
-            body {
-                background: #ffffff !important;
-                padding: 0;
-            }
-
-            /* Override dark mode for print — always light for paper */
             body,
             body.dark-mode {
-                --primary: #1a1828 !important;
-                --accent: #8a6d30 !important;
-                --accent-light: #a08040 !important;
-                --text-dark: #1a1828 !important;
-                --text-light: #5c5470 !important;
-                --text-body: #3a3452 !important;
-                --sidebar-bg: #ede8df !important;
-                --sidebar-border: #c9b88a !important;
-                --border-color: #d4c8a8 !important;
-                --page-bg: #ffffff !important;
-                --tag-bg: #f7f2e8 !important;
-                --badge-bg: #e8dfc8 !important;
-                --badge-text: #6b5020 !important;
-                --ref-bg: #f5f0e5 !important;
-                --icon-bg: #e2d9c5 !important;
-                --name-color: #1a1828 !important;
-                --hr-color: #c9b88a !important;
+                --ink: #19203a;
+                --slate: #434d66;
+                --muted: #6b7489;
+                --tie: #3a5fae;
+                --paper: #ffffff;
+                --backdrop: #eef0f5;
+                --rule: #dfe3eb;
+                background: #ffffff !important;
+                padding: 0;
+                display: block;
             }
 
             .cv-page {
-                width: 100%;
-                min-height: 100vh;
-                box-shadow: none !important;
-                display: grid;
-                background: #ffffff !important;
+                width: 210mm;
+                max-width: none;
+                min-height: 297mm;
+                border-radius: 0;
+                box-shadow: none;
             }
 
-            .sidebar {
-                background: #ede8df !important;
-                border-right: 2px solid #c9b88a !important;
+            a:hover {
+                text-decoration: none;
             }
 
-            .name {
-                color: #1a1828 !important;
-            }
-
-            .job-role::before {
-                box-shadow: none !important;
-            }
-
-            .project-badge {
-                background: #e8dfc8 !important;
-                color: #6b5020 !important;
-            }
-
-            .skill-tag::before {
-                background: #8a6d30 !important;
-            }
-
-            .btn-print,
-            .btn-toggle-theme {
-                display: none !important;
-            }
-
-            .job-card,
+            .job,
             .reference-card,
-            .sidebar-section {
-                page-break-inside: avoid;
+            .side-section {
+                break-inside: avoid;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                transition: none !important;
+                animation: none !important;
             }
         }
     </style>
-
 </head>
 
 <body class="dark-mode">
 
 
-
     <div class="cv-page">
         <aside class="sidebar">
-            <div class="profile-img-container">
-                <img src="img/photo.jpg" alt="Md. Abdur Rahim"
-                    onerror="this.src='https://via.placeholder.com/150?text=Photo'">
+            <div class="profile">
+                <div class="portrait">
+                    <img src="img/profile.jpg" alt="Portrait of Md. Abdur Rahim" width="720" height="850">
+                </div>
+
+                <div class="mobile-header">
+                    <h1 class="name">Md. Abdur Rahim</h1>
+                    <div class="designation">Project Coordinator</div>
+                </div>
+
+                <section class="side-section contact-section">
+                    <h2 class="side-title">Contact</h2>
+                    <div class="contact-item">
+                        <i class="fas fa-phone-alt" aria-hidden="true"></i>
+                        <a href="tel:+8801722108281">+880 1722-108281</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        <a href="mailto:mdrahim.cse@gmail.com">mdrahim.cse@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                        <a href="https://mdrahim.com" target="_blank" rel="noopener noreferrer">mdrahim.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
+                        <a href="https://www.linkedin.com/in/abrahim007" target="_blank"
+                            rel="noopener noreferrer">linkedin.com/in/abrahim007</a>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+                        <a href="https://maps.google.com/?q=Sadhinota+Sarani,+Uttar+Badda,+Dhaka-1212" target="_blank"
+                            rel="noopener noreferrer">Sadhinota Sarani, Uttar Badda, Dhaka-1212</a>
+                    </div>
+
+                    <a class="mobile-vcard-btn"
+                        href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3AMd.%20Abdur%20Rahim%0ATITLE%3AProject%20Manager%20%7C%20Project%20Coordinator%0ATEL%3BTYPE%3DCELL%3A%2B8801722108281%0AEMAIL%3Amdrahim.cse%40gmail.com%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fabrahim007%0AEND%3AVCARD"
+                        download="contact.vcf"><i class="fas fa-address-card" aria-hidden="true"></i> Save contact</a>
+                </section>
             </div>
 
-            <div class="mobile-header">
-                <h1 class="name">Md. Abdur Rahim</h1>
-                <div class="designation">Project Coordinator | Support Manager</div>
+            <section class="side-section skills-section">
+                <h2 class="side-title">Skills &amp; expertise</h2>
+                <ul class="skill-list">
+                    <li>IT Project Management</li>
+                    <li>Business Analysis (BA)</li>
+                    <li>Requirement Gathering</li>
+                    <li>ITSM &amp; Operations</li>
+                    <li>Team Leadership</li>
+                    <li>Jira / Confluence</li>
+                    <li>MS Excel (Advanced)</li>
+                </ul>
+            </section>
+
+            <section class="side-section education-section">
+                <h2 class="side-title">Education</h2>
+                <div class="edu">
+                    <span class="edu-year">2023</span>
+                    <div>
+                        <span class="edu-degree">B.Sc. in CSE</span>
+                        <span class="edu-school">Asian University of Bangladesh</span>
+                    </div>
+                </div>
+                <div class="edu">
+                    <span class="edu-year">2020</span>
+                    <div>
+                        <span class="edu-degree">Diploma in Engineering</span>
+                        <span class="edu-school">Kurigram Polytechnic Institute</span>
+                    </div>
+                </div>
+                <div class="edu">
+                    <span class="edu-year">2016</span>
+                    <div>
+                        <span class="edu-degree">Secondary School Certificate</span>
+                        <span class="edu-school">Kurigram Govt. High School</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="side-section qr-row">
+                <div class="qr-tile" role="img" aria-label="QR code linking to LinkedIn profile">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" class="qr-svg" aria-hidden="true"><path stroke="#1f2643" d="M0 0.5h7m3 0h1m1 0h2m2 0h1m1 0h1m3 0h7m-29 1h1m5 0h1m1 0h1m3 0h1m4 0h1m2 0h1m1 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h1m3 0h1m3 0h1m2 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m4 0h1m2 0h1m2 0h4m1 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h1m1 0h1m1 0h2m1 0h1m5 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-21 1h1m2 0h2m1 0h1m1 0h1m2 0h2m-21 1h1m5 0h1m1 0h1m3 0h1m4 0h3m1 0h2m2 0h3m-28 1h5m3 0h1m1 0h3m1 0h2m1 0h4m2 0h2m1 0h2m-28 1h1m1 0h1m2 0h3m1 0h2m1 0h1m2 0h3m4 0h1m-22 1h1m6 0h1m10 0h2m2 0h1m1 0h1m-23 1h2m1 0h1m3 0h1m2 0h2m1 0h1m3 0h1m1 0h2m4 0h1m-29 1h3m5 0h1m3 0h2m1 0h6m1 0h1m1 0h1m2 0h2m-29 1h4m2 0h3m1 0h1m2 0h3m2 0h1m1 0h4m1 0h2m-23 1h1m2 0h1m1 0h1m2 0h3m1 0h1m3 0h5m1 0h1m1 0h1m-25 1h1m1 0h1m2 0h1m2 0h1m1 0h1m2 0h1m1 0h1m3 0h1m1 0h2m-27 1h1m1 0h1m1 0h1m2 0h2m1 0h3m2 0h6m1 0h3m1 0h3m-29 1h8m3 0h1m1 0h3m3 0h2m4 0h1m2 0h1m-29 1h1m2 0h3m2 0h1m1 0h3m1 0h1m3 0h1m1 0h1m1 0h3m-25 1h1m3 0h1m1 0h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h5m1 0h3m-21 1h3m2 0h1m1 0h1m1 0h2m1 0h1m3 0h2m-26 1h7m3 0h6m1 0h1m1 0h2m1 0h1m1 0h3m-27 1h1m5 0h1m2 0h2m1 0h2m1 0h1m3 0h2m3 0h1m3 0h1m-29 1h1m1 0h3m1 0h1m3 0h2m1 0h1m1 0h1m3 0h7m2 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m1 0h2m1 0h2m1 0h2m1 0h1m1 0h1m1 0h2m1 0h1m-29 1h1m1 0h3m1 0h1m3 0h6m2 0h2m1 0h7m-28 1h1m5 0h1m2 0h2m4 0h2m6 0h1m1 0h2m1 0h1m-29 1h7m1 0h1m1 0h1m2 0h3m1 0h1m1 0h1m2 0h5"/></svg>
+                </div>
+                <div class="qr-caption"><strong>Scan for LinkedIn</strong>linkedin.com/in/abrahim007</div>
             </div>
-
-            <div class="sidebar-section contact-section">
-                <div class="sidebar-title"><i class="fas fa-address-card"></i>Contact</div>
-                <div class="contact-item">
-                    <i class="fas fa-phone-alt"></i>
-                    <span><a href="tel:+8801722108281">+880 1722-108281</a></span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-envelope"></i>
-                    <span><a href="mailto:mdrahim.cse@gmail.com">mdrahim.cse@gmail.com</a></span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-globe"></i>
-                    <span><a href="https://mdrahim.com" target="_blank">mdrahim.com</a></span>
-                </div>
-                <div class="contact-item">
-                    <i class="fab fa-linkedin"></i>
-                    <span><a href="https://www.linkedin.com/in/abrahim007"
-                            target="_blank">linkedin.com/in/abrahim007</a></span>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <span><a href="https://maps.google.com/?q=Sadhinota+Sarani,+Uttar+Badda,+Dhaka-1212"
-                            target="_blank">Sadhinota Sarani, Uttar Badda, Dhaka-1212</a></span>
-                </div>
-
-                <div class="mobile-vcard-btn">
-                    <a href="data:text/vcard;charset=utf-8,BEGIN%3AVCARD%0AVERSION%3A3.0%0AFN%3AMd.%20Abdur%20Rahim%0ATITLE%3AProject%20Manager%20%7C%20Project%20Coordinator%0ATEL%3BTYPE%3DCELL%3A%2B8801722108281%0AEMAIL%3Amdrahim.cse%40gmail.com%0AURL%3Ahttps%3A%2F%2Fwww.linkedin.com%2Fin%2Fabrahim007%0AEND%3AVCARD"
-                        download="contact.vcf"><i class="fas fa-address-card"></i> Save Contact</a>
-                </div>
-            </div>
-
-            <div class="sidebar-section skills-section">
-                <div class="sidebar-title"><i class="fas fa-cogs"></i>Skills &amp; Expertise</div>
-                <span class="skill-tag">IT Project Management</span>
-                <span class="skill-tag">Business Analysis (BA)</span>
-                <span class="skill-tag">Requirement Gathering</span>
-                <span class="skill-tag">ITSM & Operations</span>
-                <span class="skill-tag">Team Leadership</span>
-                <span class="skill-tag">Jira / Confluence</span>
-                <span class="skill-tag">MS Excel (Advanced)</span>
-            </div>
-
-            <div class="sidebar-section education-section">
-                <div class="sidebar-title"><i class="fas fa-graduation-cap"></i>Education</div>
-                <div class="info-block">
-                    <strong>B.Sc. in CSE</strong>
-                    Asian University of Bangladesh<br>
-                    <span style="color: var(--text-light)">2023</span>
-                </div>
-                <div class="info-block">
-                    <strong>Diploma in Engineering</strong>
-                    Kurigram Polytechnic Institute<br>
-                    <span style="color: var(--text-light)">2020</span>
-                </div>
-                <div class="info-block">
-                    <strong>Secondary School Certificate</strong>
-                    Kurigram Govt. High School<br>
-                    <span style="color: var(--text-light)">2016</span>
-                </div>
-            </div>
-
-            <div class="sidebar-section qr-code-container">
-                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://www.linkedin.com/in/abrahim007"
-                    alt="LinkedIn QR Code">
-                <div style="font-size: 11px; color: var(--text-light); margin-top: 5px;">Scan for LinkedIn</div>
-            </div>
-
         </aside>
 
         <main class="main-content">
             <header class="header">
                 <h1 class="name">Md. Abdur Rahim</h1>
-                <div class="designation">Project Coordinator | Support Manager</div>
+                <div class="designation">Project Coordinator</div>
             </header>
 
-            <div class="summary">
-                IT professional with over 4 years of experience leading cross-functional teams. I currently manage the
+            <p class="summary">
+                IT professional with over 5 years of experience leading cross-functional teams. I currently manage the
                 national <strong>myGov ITSM Project</strong>, where I focus on system Implementation, mitigating risks,
-                and
-                enforcing SLAs. I am looking to bring this technical leadership to a role focused on complete project
-                ownership, guiding teams to deliver on core business objectives.
-            </div>
+                and enforcing SLAs. I am looking to bring this technical leadership to a role focused on complete
+                project ownership, guiding teams to deliver on core business objectives.
+            </p>
 
-            <div class="experience-section">
-                <div class="section-title">
-                    <i class="fas fa-briefcase"></i>
-                    <span class="section-title-text">Professional Experience</span>
-                </div>
+            <section class="experience-section">
+                <h2 class="section-title">Professional experience</h2>
 
-                <div class="job-card">
-                    <div class="job-role">Project Coordinator <span class="amp-plain">&amp;</span> Support Manager</div>
-                    <div class="job-content">
-                        <div class="job-details">
-                            <span>UY Systems Ltd.</span>
-                            <span>Dec 2023 – Present</span>
-                        </div>
-                        <span class="project-badge">Project: myGov ITSM Project (a2i)</span>
-                        <div class="job-desc">
-                            <ul>
-                                <li><strong>Team Leadership:</strong> Led the Support, Implementation, Call Center QA
-                                    teams for the national myGov ITSM project. I managed daily schedules and team
-                                    resources to keep operations running smoothly.</li>
-                                <li><strong>System Implementation:</strong> Managed the practical implementation of
-                                    myGov system for various government offices/agencies. This involved handling system
-                                    configurations, user onboarding, and live technical support.</li>
-                                <li><strong>Stakeholder Reporting:</strong> Built and maintained clear reporting systems
-                                    to give executives and government stakeholders accurate updates on team performance
-                                    and project health.
-                                </li>
-                                <li><strong>SLA & Operations Management:</strong> Handled daily operational tasks and
-                                    solved problems early to ensure our support and call center teams strictly met all
-                                    client Service Level Agreements.</li>
-                            </ul>
-                        </div>
+                <article class="job current">
+                    <div class="job-head">
+                        <h3 class="job-role">Project Coordinator &amp; Support Manager</h3>
+                        <span class="job-dates">Dec 2023 – Present</span>
                     </div>
-                </div>
-
-                <div class="job-card">
-                    <div class="job-role">Sr. Executive (Implementation <span class="amp-plain">&amp;</span> Support)
+                    <div class="job-org">
+                        <span class="org-name">UY Systems Ltd.</span>
+                        <span class="project"><span>Project:</span> myGov ITSM Project (a2i)</span>
                     </div>
-                    <div class="job-content">
-                        <div class="job-details">
-                            <span>Business Automation Ltd.</span>
-                            <span>Mar 2021 – Nov 2023</span>
-                        </div>
-                        <span class="project-badge">Project: National Portal Framework (a2i)</span>
-                        <div class="job-desc">
-                            <ul>
-                                <li><strong>Team Operations:</strong> Guided daily support tasks and mentored team
-                                    members to keep the portal's operations running smoothly.</li>
-                                <li><strong>Quality Assurance:</strong> Handled manual testing for government website
-                                    features to make sure everything worked exactly as required.</li>
-                                <li><strong>Client Support:</strong> Managed incoming technical issues and user
-                                    requests. I focused on fixing the root causes of problems to reduce future support
-                                    tickets.</li>
-                                <li><strong>Training & Documentation:</strong> Wrote clear user guides and led
-                                    practical training sessions so users knew exactly how to navigate the National
-                                    Portal
-                                    Framework.</li>
-                            </ul>
-                        </div>
+                    <div class="job-desc">
+                        <ul>
+                            <li><strong>Team Leadership:</strong> Led the Support, Implementation, Call Center QA
+                                teams for the national myGov ITSM project. I managed daily schedules and team
+                                resources to keep operations running smoothly.</li>
+                            <li><strong>System Implementation:</strong> Managed the practical implementation of
+                                myGov system for various government offices/agencies. This involved handling system
+                                configurations, user onboarding, and live technical support.</li>
+                            <li><strong>Stakeholder Reporting:</strong> Built and maintained clear reporting systems
+                                to give executives and government stakeholders accurate updates on team performance
+                                and project health.</li>
+                            <li><strong>SLA &amp; Operations Management:</strong> Handled daily operational tasks and
+                                solved problems early to ensure our support and call center teams strictly met all
+                                client Service Level Agreements.</li>
+                        </ul>
                     </div>
-                </div>
+                </article>
 
-                <div class="job-card" style="margin-bottom: 0;">
-                    <div class="job-role">Data Entry Operator</div>
-                    <div class="job-content">
-                        <div class="job-details">
-                            <span>Chhinnamukul Bangladesh</span>
-                            <span>Jul 2018 – Nov 2019</span>
-                        </div>
-                        <span class="project-badge">Project: Basic Literacy Project (MOPME)</span>
-                        <div class="job-desc">
-                            <ul>
-                                <li>Accurately entered and updated data into designated systems with high precision.
-                                </li>
-                                <li>Performed quality checks on data to identify and correct errors.</li>
-                            </ul>
-                        </div>
+                <article class="job">
+                    <div class="job-head">
+                        <h3 class="job-role">Sr. Executive (Implementation &amp; Support)</h3>
+                        <span class="job-dates">Mar 2021 – Nov 2023</span>
                     </div>
-                </div>
-            </div>
+                    <div class="job-org">
+                        <span class="org-name">Business Automation Ltd.</span>
+                        <span class="project"><span>Project:</span> National Portal Framework (a2i)</span>
+                    </div>
+                    <div class="job-desc">
+                        <ul>
+                            <li><strong>Team Operations:</strong> Guided daily support tasks and mentored team
+                                members to keep the portal's operations running smoothly.</li>
+                            <li><strong>Quality Assurance:</strong> Handled manual testing for government website
+                                features to make sure everything worked exactly as required.</li>
+                            <li><strong>Client Support:</strong> Managed incoming technical issues and user
+                                requests. I focused on fixing the root causes of problems to reduce future support
+                                tickets.</li>
+                            <li><strong>Training &amp; Documentation:</strong> Wrote clear user guides and led
+                                practical training sessions so users knew exactly how to navigate the National
+                                Portal Framework.</li>
+                        </ul>
+                    </div>
+                </article>
 
-            <div class="reference-section">
-                <div class="section-title">
-                    <i class="fas fa-user-check"></i>
-                    <span class="section-title-text">Reference</span>
-                </div>
+                <article class="job">
+                    <div class="job-head">
+                        <h3 class="job-role">Data Entry Operator</h3>
+                        <span class="job-dates">Jul 2018 – Nov 2019</span>
+                    </div>
+                    <div class="job-org">
+                        <span class="org-name">Chhinnamukul Bangladesh</span>
+                        <span class="project"><span>Project:</span> Basic Literacy Project (MOPME)</span>
+                    </div>
+                    <div class="job-desc">
+                        <ul>
+                            <li>Accurately entered and updated data into designated systems with high precision.</li>
+                            <li>Performed quality checks on data to identify and correct errors.</li>
+                        </ul>
+                    </div>
+                </article>
+            </section>
+
+            <section class="reference-section">
+                <h2 class="section-title">Reference</h2>
                 <div class="reference-card">
-                    <strong>Md. Moniruzzaman, PMP</strong><br>
-                    Project Director & CTO, UY Systems Ltd.<br>
-                    <a href="mailto:zaman@uysys.com">zaman@uysys.com</a> | +880 1712-027826
+                    <div>
+                        <span class="ref-name">Md. Moniruzzaman, PMP</span>
+                        Project Director &amp; CTO, UY Systems Ltd.
+                    </div>
+                    <div class="ref-contact">
+                        <a href="mailto:zaman@uysys.com"><i class="fas fa-envelope" aria-hidden="true"></i>zaman@uysys.com</a>
+                        <a href="tel:+8801712027826"><i class="fas fa-phone-alt" aria-hidden="true"></i>+880 1712-027826</a>
+                    </div>
                 </div>
-            </div>
-
+            </section>
         </main>
     </div>
 
     <script>
+        // Called by the portfolio's CV modal: toggleTheme(true|false), or no argument to flip.
         function toggleTheme(forceDark) {
             if (forceDark === true) {
                 document.body.classList.add('dark-mode');
@@ -880,13 +972,10 @@
             }
         }
 
-        const urlParams = new URLSearchParams(window.location.search);
-        const theme = urlParams.get('theme');
-        if (theme === 'light') {
-            document.body.classList.remove('dark-mode');
-        } else if (theme === 'dark') {
-            document.body.classList.add('dark-mode');
-        }    </script>
+        const theme = new URLSearchParams(window.location.search).get('theme');
+        if (theme === 'light') toggleTheme(false);
+        else if (theme === 'dark') toggleTheme(true);
+    </script>
 </body>
 
 </html>

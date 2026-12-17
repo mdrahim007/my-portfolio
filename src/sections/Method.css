@@ -1,0 +1,457 @@
+.method {
+  padding-bottom: calc(var(--section-y) + var(--sheet-r));
+}
+
+.method__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 32px clamp(40px, 6vw, 110px);
+  align-items: end;
+  margin-bottom: clamp(56px, 7vw, 104px);
+}
+
+.method__head .lead {
+  max-width: 40ch;
+  color: var(--bone-body);
+}
+
+.method__body {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(32px, 5vw, 80px);
+  align-items: start;
+}
+
+/* tabs: big, quiet rows; the open one gets the light */
+.method__tabs {
+  display: grid;
+  border-top: 1px solid var(--line);
+}
+
+.method__tab {
+  position: relative;
+  display: grid;
+  gap: 6px;
+  padding: 26px 0 26px 28px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  background: none;
+  color: var(--muted);
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.4s;
+}
+
+.method__tab::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 32px;
+  width: 10px;
+  height: 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 50%;
+  transition: background-color 0.4s, border-color 0.4s, transform 0.5s var(--ease);
+}
+
+.method__tab[aria-selected='true']::before {
+  border-color: var(--mint);
+  background: var(--mint);
+  transform: scale(1.2);
+}
+
+.method__tab:hover,
+.method__tab[aria-selected='true'] {
+  color: var(--fg);
+}
+
+.method__tag {
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+
+.method__title {
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+  font-weight: 700;
+  font-stretch: 110%;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+
+.method__desc {
+  display: grid;
+  grid-template-rows: 0fr;
+  color: var(--body);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  opacity: 0;
+  transition: grid-template-rows 0.6s var(--ease), opacity 0.5s, margin 0.6s var(--ease);
+}
+
+.method__desc {
+  overflow: hidden;
+}
+
+.method__tab[aria-selected='true'] .method__desc {
+  grid-template-rows: 1fr;
+  margin-top: 6px;
+  opacity: 1;
+}
+
+/* the stage */
+.method__stage {
+  position: relative;
+  padding: clamp(16px, 2.4vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background:
+    radial-gradient(70% 70% at 50% 40%, rgba(111, 215, 168, 0.07), transparent 70%),
+    var(--night-2);
+}
+
+.method__swap {
+  animation: swap-in 0.8s var(--ease);
+}
+
+@keyframes swap-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.98);
+  }
+}
+
+.method__hint {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.method__notes {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 24px 40px;
+  margin-top: 32px;
+  animation: swap-in 0.8s var(--ease);
+}
+
+.method__points li {
+  position: relative;
+  padding: 10px 0 10px 22px;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.96rem;
+}
+
+.method__points li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 19px;
+  width: 8px;
+  height: 1.5px;
+  background: var(--mint);
+}
+
+.method__impact {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  color: var(--fg);
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+@media (max-width: 960px) {
+  .method__head,
+  .method__body,
+  .method__notes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- shared diagram styles ---------- */
+
+.diagram {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--font);
+  user-select: none;
+  touch-action: none;
+}
+
+.diagram text {
+  fill: var(--bone);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* stakeholder web */
+.web__link {
+  fill: none;
+  stroke: rgba(232, 239, 233, 0.32);
+  stroke-width: 1.5;
+  stroke-dasharray: 1;
+  transition: stroke 0.3s, stroke-width 0.3s, opacity 0.3s;
+}
+
+.web__link--cross {
+  stroke-dasharray: 0.012 0.012;
+  stroke: rgba(232, 239, 233, 0.2);
+}
+
+.web.has-focus .web__link {
+  opacity: 0.25;
+}
+
+.web .web__link.is-lit {
+  opacity: 1;
+  stroke: var(--mint);
+  stroke-width: 2.2;
+}
+
+.web__node {
+  cursor: grab;
+  outline: none;
+}
+
+.web__node:active {
+  cursor: grabbing;
+}
+
+.web__node rect,
+.web__node circle {
+  fill: var(--night-3);
+  stroke: rgba(232, 239, 233, 0.35);
+  stroke-width: 1.2;
+  transition: fill 0.3s, stroke 0.3s;
+}
+
+.web__node--hub circle {
+  fill: var(--sun);
+  stroke: none;
+}
+
+.web__node--hub text {
+  fill: #fff;
+  font-weight: 700;
+}
+
+.web.has-focus .web__node:not(.is-lit) {
+  opacity: 0.45;
+}
+
+.web__node.is-lit rect {
+  fill: var(--mint);
+  stroke: var(--mint);
+}
+
+.web__node.is-lit:not(.web__node--hub) text {
+  fill: var(--night);
+}
+
+.web__node:focus-visible rect,
+.web__node:focus-visible circle {
+  stroke: var(--bone);
+  stroke-width: 2.5;
+}
+
+/* escalation */
+.esc {
+  display: grid;
+  justify-items: center;
+}
+
+.esc__rail {
+  stroke: rgba(232, 239, 233, 0.2);
+  stroke-width: 1.5;
+  stroke-dasharray: 3 5;
+}
+
+.esc__tier {
+  --hit: 0;
+}
+
+.esc__tier rect {
+  fill: color-mix(in srgb, var(--mint) calc(var(--hit) * 16%), var(--night-3));
+  stroke: color-mix(in srgb, var(--mint) calc(var(--hit) * 100%), rgba(232, 239, 233, 0.22));
+  stroke-width: 1.2;
+}
+
+.esc__name {
+  fill: var(--mint) !important;
+  font-weight: 800 !important;
+}
+
+.esc__ticket rect {
+  fill: var(--sun);
+}
+
+.esc__ticket text {
+  fill: #fff;
+  font-size: 12px;
+}
+
+.esc__ring {
+  fill: none;
+  stroke: rgba(232, 239, 233, 0.12);
+  stroke-width: 10;
+}
+
+.esc__arc {
+  fill: none;
+  stroke: var(--mint);
+  stroke-width: 10;
+  stroke-linecap: round;
+}
+
+.esc__alert {
+  stroke: var(--sun);
+  stroke-width: 3;
+}
+
+.esc__pct {
+  font-size: 26px !important;
+  font-weight: 750 !important;
+}
+
+.esc__cap {
+  fill: var(--bone-muted) !important;
+  font-size: 11.5px !important;
+}
+
+.esc__done rect {
+  fill: rgba(111, 215, 168, 0.14);
+  stroke: var(--mint);
+}
+
+.esc__done path {
+  fill: none;
+  stroke: var(--mint);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.esc__done text {
+  fill: var(--mint);
+}
+
+.esc__run {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  padding: 10px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(232, 239, 233, 0.06);
+  color: var(--fg);
+  font-size: 0.92rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.esc__run:hover:not(:disabled) {
+  border-color: var(--mint);
+  background: rgba(111, 215, 168, 0.12);
+}
+
+.esc__run:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.esc__run svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* dashboard */
+.dash__title {
+  font-size: 14px !important;
+  font-weight: 700 !important;
+}
+
+.dash__note {
+  fill: var(--bone-muted) !important;
+  font-size: 11.5px !important;
+}
+
+.dash__axis {
+  stroke: rgba(232, 239, 233, 0.22);
+}
+
+.dash__planned {
+  fill: none;
+  stroke: var(--bone-muted);
+  stroke-width: 1.5;
+}
+
+.dash__actual {
+  fill: var(--mint);
+}
+
+.dash__hit {
+  fill: transparent;
+}
+
+.dash__ms,
+.dash__row,
+.dash g[tabindex] {
+  outline: none;
+  cursor: help;
+}
+
+.dash__ms:hover .dash__planned,
+.dash__ms:focus-visible .dash__planned {
+  stroke: var(--bone);
+}
+
+.dash__label {
+  fill: var(--bone-body) !important;
+  font-size: 12px !important;
+}
+
+.dash__bar {
+  fill: rgba(232, 239, 233, 0.1);
+}
+
+.dash__fill {
+  fill: var(--mint);
+  transition: fill 0.3s;
+}
+
+.dash__row:hover .dash__fill,
+.dash__row:focus-visible .dash__fill {
+  fill: var(--bone);
+}
+
+.dash__plan {
+  stroke: rgba(232, 239, 233, 0.3);
+  stroke-dasharray: 4 5;
+}
+
+.dash__line {
+  fill: none;
+  stroke: var(--mint);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+}
+
+.dash__now {
+  fill: var(--sun);
+}
+
+.dash__tip {
+  min-height: 1.5em;
+  margin-top: 6px;
+  color: var(--bone);
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-align: center;
+}

@@ -1,77 +1,47 @@
-import { useEffect, useState } from 'react';
-import Lenis from 'lenis';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import CanvasBackground from './components/CanvasBackground';
-import Navbar from './components/Navbar';
-import { Hero } from './components/Hero';
-import { BentoGrid } from './components/BentoGrid';
-import { Experience } from './components/Experience';
-import { ProjectShowcases } from './components/ProjectShowcases';
-import { DocumentationAndFeedback } from './components/DocumentationAndFeedback';
-import { About } from './components/About';
-import { Contact } from './components/Contact';
-import { CustomCursor } from './components/CustomCursor';
+import { useCallback, useState } from 'react';
+import { useButtonFill, useLenis } from './lib/motion';
+import Nav from './sections/Nav';
+import Atlas from './sections/Atlas';
+import Numbers from './sections/Numbers';
+import Work from './sections/Work';
+import Method from './sections/Method';
+import Toolkit from './sections/Toolkit';
+import Quote from './sections/Quote';
+import About from './sections/About';
+import Contact from './sections/Contact';
+import Footer from './sections/Footer';
+import Cursor from './components/Cursor';
+import { CVModal } from './components/CVModal';
 import { WhatsAppButton } from './components/BackToTop';
-import { TiltEffect } from './components/TiltEffect';
-import { IntroScreen } from './components/IntroScreen';
-import { HireMeButton } from './components/HireMeButton';
-import { ContactModal } from './components/ContactModal';
 
-
-gsap.registerPlugin(ScrollTrigger);
-
-function App() {
-  const [showIntro, setShowIntro] = useState(true);
-  const [isContactModalOpen, setIsContactModalOpen] = useState(false);
-
-  useEffect(() => {
-    // ─── Lenis smooth scroll ────────────────────────────────────────────────
-    const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      smooth: true,
-    });
-
-    window.__lenis = lenis;
-
-    lenis.on('scroll', ScrollTrigger.update);
-
-    gsap.ticker.add((time) => {
-      lenis.raf(time * 1000);
-    });
-
-    gsap.ticker.lagSmoothing(0);
-
-    return () => {
-      window.__lenis = null;
-      lenis.destroy();
-      gsap.ticker.remove(lenis.raf);
-    };
-  }, []);
+export default function App() {
+  useLenis();
+  useButtonFill();
+  const [cvOpen, setCvOpen] = useState(false);
+  const openCV = useCallback(() => setCvOpen(true), []);
+  const closeCV = useCallback(() => setCvOpen(false), []);
 
   return (
     <>
-      {showIntro && <IntroScreen onComplete={() => setShowIntro(false)} />}
-      <Navbar />
-      <HireMeButton onClick={() => setIsContactModalOpen(true)} />
-      <ContactModal isOpen={isContactModalOpen} onClose={() => setIsContactModalOpen(false)} />
-      <CustomCursor />
-      <TiltEffect />
-      <CanvasBackground />
-      <main>
-        <Hero />
-        <BentoGrid />
-        <Experience />
-        <ProjectShowcases />
-        <DocumentationAndFeedback />
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <Nav onOpenCV={openCV} />
+      <main id="main">
+        <Atlas onOpenCV={openCV} />
+        <Numbers />
+        <Work />
+        <Method />
+        <Toolkit />
+        <Quote />
         <About />
         <Contact />
       </main>
+      <Footer />
+      <CVModal open={cvOpen} onClose={closeCV} />
       <WhatsAppButton />
-
+      <Cursor />
+      <div className="grain" aria-hidden="true" />
     </>
   );
 }
-
-export default App;

@@ -1,0 +1,117 @@
+.has-cursor,
+.has-cursor * {
+  cursor: none !important;
+}
+
+.has-cursor input,
+.has-cursor textarea,
+.has-cursor select,
+.has-cursor [contenteditable] {
+  cursor: text !important;
+}
+
+.cursor {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.cursor-in .cursor {
+  opacity: 1;
+}
+
+.cursor__dot,
+.cursor__ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+
+.cursor__dot {
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: var(--sun);
+  transition: opacity 0.25s, width 0.3s var(--ease), height 0.3s var(--ease), margin 0.3s var(--ease);
+}
+
+.cursor__ring {
+  width: 0;
+  height: 0;
+}
+
+.cursor__disc {
+  position: absolute;
+  left: -18px;
+  top: -18px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(232, 239, 233, 0.5);
+  border-radius: 50%;
+  mix-blend-mode: difference;
+  transition:
+    left 0.5s var(--ease),
+    top 0.5s var(--ease),
+    width 0.5s var(--ease),
+    height 0.5s var(--ease),
+    background-color 0.4s,
+    border-color 0.4s,
+    opacity 0.3s;
+}
+
+.cursor__label {
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  opacity: 0;
+  transform: scale(0.6);
+  transition: opacity 0.3s, transform 0.5s var(--ease);
+}
+
+.cursor--link .cursor__disc {
+  left: -30px;
+  top: -30px;
+  width: 60px;
+  height: 60px;
+  border-color: rgba(232, 239, 233, 0.9);
+}
+
+.cursor--link .cursor__dot {
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+}
+
+.cursor--label .cursor__disc {
+  left: -46px;
+  top: -46px;
+  width: 92px;
+  height: 92px;
+  border-color: transparent;
+  background: var(--sun);
+  mix-blend-mode: normal;
+}
+
+.cursor--label .cursor__label {
+  opacity: 1;
+  transform: none;
+}
+
+.cursor--label .cursor__dot,
+.cursor--text .cursor__dot,
+.cursor--text .cursor__disc {
+  opacity: 0;
+}
+
+.cursor-down .cursor__disc {
+  transform: scale(0.82);
+}
