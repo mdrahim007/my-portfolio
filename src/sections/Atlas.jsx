@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
-import { KURIGRAM } from '../data/bangladesh';
+import { DHAKA } from '../data/bangladesh';
 import { Atlas as AtlasEngine, HQ_UNIT, MAP_H, MAP_W } from '../lib/atlas';
 import { gsap, prefersReducedMotion, ScrollTrigger, useReveals } from '../lib/motion';
 import Hero from './Hero';
@@ -7,15 +7,16 @@ import Story from './Story';
 import './Atlas.css';
 
 const CENTER = { fu: MAP_W / 2, fv: MAP_H / 2 };
-const [KU, KV] = HQ_UNIT[KURIGRAM];
+const [DU, DV] = HQ_UNIT[DHAKA];
 
 // What the map shows for the hero and each chapter (reduced motion jumps between these).
 const STATES = [
-  { zoom: 1, ...CENTER, ambient: 1, kurigram: 0, route: 0, dhaka: 0, lit: 0, pulses: 0 },
-  { zoom: 2.15, fu: KU, fv: KV + 0.25, ambient: 0, kurigram: 1, route: 0, dhaka: 0, lit: 0, pulses: 0 },
-  { zoom: 1, ...CENTER, ambient: 0, kurigram: 0.55, route: 1, dhaka: 1, lit: 1, pulses: 0 },
-  { zoom: 1, ...CENTER, ambient: 0, kurigram: 0.55, route: 1, dhaka: 1, lit: 1, pulses: 1 },
+  { zoom: 1, ...CENTER, ambient: 1, dhaka: 0, lit: 0, pulses: 0 },
+  { zoom: 1, ...CENTER, ambient: 0, dhaka: 1, lit: 1, pulses: 0 },
+  { zoom: 1, ...CENTER, ambient: 0, dhaka: 1, lit: 1, pulses: 1 },
 ];
+// Where each chapter sits on the progress rail.
+const STOPS = [0.24, 0.78];
 
 /**
  * The map stage stays on screen (sticky) through the hero and the story,
@@ -59,7 +60,7 @@ export default function Atlas({ onOpenCV }) {
             onToggle: (self) => {
               if (self.isActive) {
                 Object.assign(s, STATES[i + 1]);
-                setRail([0.15, 0.5, 0.86][i]);
+                setRail(STOPS[i]);
               } else if (i === 0 && self.direction < 0) {
                 Object.assign(s, STATES[0]);
                 setRail(0);
@@ -82,13 +83,12 @@ export default function Atlas({ onOpenCV }) {
           onUpdate: (self) => setRail(self.progress),
         },
       });
-      tl.to(s, { ...STATES[1], duration: 2.4 }, 0.2)
-        .to(s, { zoom: 1, ...CENTER, duration: 1.7 }, 3.4)
-        .to(s, { route: 1, dhaka: 1, duration: 1.5, ease: 'power1.inOut' }, 3.6)
-        .to(s, { lit: 1, duration: 2.3, ease: 'none' }, 4.9)
-        .to(s, { kurigram: 0.55, duration: 1 }, 5.6)
-        .to(s, { pulses: 1, duration: 1, ease: 'none' }, 7.3)
-        .to({}, { duration: 1.2 }, 8.8);
+      // Chapter one: in on Dhaka, then out as every district comes online. Chapter two: services flow out.
+      tl.to(s, { ambient: 0, dhaka: 1, zoom: 1.7, fu: DU, fv: DV, duration: 1.6 }, 0.2)
+        .to(s, { zoom: 1, ...CENTER, duration: 1.8 }, 2)
+        .to(s, { lit: 1, duration: 2.4, ease: 'none' }, 1.7)
+        .to(s, { pulses: 1, duration: 1, ease: 'none' }, 4.8)
+        .to({}, { duration: 1.2 }, 6);
 
       // Phones: the text sits over the map in the hero; in the story it moves to cards.
       mm.add('(max-width: 819px)', () => {
@@ -131,13 +131,10 @@ export default function Atlas({ onOpenCV }) {
           <span className="atlas__rail-track">
             <span className="atlas__rail-fill" />
           </span>
-          <span className="atlas__stop" style={{ '--at': 0.15 }}>
-            Kurigram
-          </span>
-          <span className="atlas__stop" style={{ '--at': 0.5 }}>
+          <span className="atlas__stop" style={{ '--at': STOPS[0] }}>
             64 districts
           </span>
-          <span className="atlas__stop atlas__stop--now" style={{ '--at': 0.86 }}>
+          <span className="atlas__stop atlas__stop--now" style={{ '--at': STOPS[1] }}>
             Now
           </span>
         </div>

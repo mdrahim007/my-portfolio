@@ -1,6 +1,6 @@
 import { chapters } from '../data/profile';
 
-/** Three chapters of text; the map behind them follows the scroll (see Atlas). */
+/** The chapters of text; the map behind them follows the scroll (see Atlas). */
 export default function Story({ innerRef }) {
   return (
     <section id="story" className="story" ref={innerRef} aria-labelledby="story-title">

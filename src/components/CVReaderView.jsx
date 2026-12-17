@@ -153,7 +153,7 @@ const JobCard = ({ role, company, period, project, bullets, t }) => (
 );
 
 /* ── Education block ── */
-const EduBlock = ({ degree, school, year, t }) => (
+const EduBlock = ({ degree, school, t }) => (
     <div style={{ marginBottom: '1rem' }}>
         <strong style={{
             display: 'block', color: t.heading,
@@ -164,11 +164,6 @@ const EduBlock = ({ degree, school, year, t }) => (
             fontSize: '0.8rem', color: t.body,
             fontFamily: 'var(--font-text)',
         }}>{school}</span>
-        <span style={{
-            display: 'block', fontSize: '0.72rem',
-            color: t.muted, marginTop: '0.15rem',
-            fontFamily: 'var(--font-text)',
-        }}>{year}</span>
     </div>
 );
 
@@ -301,15 +296,6 @@ export const CVReaderView = ({ isDark = true }) => {
                             <><strong style={{ color: bs }}>Training & Documentation:</strong> Wrote clear user guides and led practical training sessions for the National Portal Framework.</>,
                         ]}
                     />
-                    <JobCard t={t}
-                        role="Data Entry Operator"
-                        company="Chhinnamukul Bangladesh" period="Jul 2018 – Nov 2019"
-                        project="Project: Basic Literacy Project (MOPME)"
-                        bullets={[
-                            'Accurately entered and updated data into designated systems with high precision.',
-                            'Performed quality checks on data to identify and correct errors.',
-                        ]}
-                    />
                 </section>
 
                 {/* ── Skills ── */}
@@ -323,9 +309,7 @@ export const CVReaderView = ({ isDark = true }) => {
                 {/* ── Education ── */}
                 <section style={{ marginBottom: '2.5rem' }}>
                     <SectionHead icon={<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 14.72l5-2.45v3.72z"/></svg>} title="Education" t={t} />
-                    <EduBlock t={t} degree="B.Sc. in CSE" school="Asian University of Bangladesh" year="2023" />
-                    <EduBlock t={t} degree="Diploma in Engineering" school="Kurigram Polytechnic Institute" year="2020" />
-                    <EduBlock t={t} degree="Secondary School Certificate" school="Kurigram Govt. High School" year="2016" />
+                    <EduBlock t={t} degree="B.Sc. in CSE" school="Asian University of Bangladesh" />
                 </section>
 
                 {/* ── Reference ── */}

@@ -1,9 +1,9 @@
-import { BOUNDS, DHAKA, DISTRICTS, KURIGRAM, OUTLINE } from '../data/bangladesh';
+import { BOUNDS, DHAKA, DISTRICTS, OUTLINE } from '../data/bangladesh';
 
 /*
  * The dot map of Bangladesh.
  * Every dot belongs to its nearest district headquarters, so a district can light
- * up, flash or turn red as a whole. State lives in `atlas.s` and is tweened by GSAP
+ * up or flash as a whole. State lives in `atlas.s` and is tweened by GSAP
  * from outside; the engine only draws what the state says.
  */
 
@@ -40,7 +40,6 @@ const RANK = (() => {
 const COLORS = [
   [232, 239, 233], // bone
   [111, 215, 168], // mint: online
-  [244, 42, 65], // sun red: origin, now
 ];
 const LEVELS = 14;
 const FONT = '"Mona Sans Variable", "Mona Sans", system-ui, sans-serif';
@@ -69,8 +68,6 @@ export class Atlas {
     this.s = {
       assemble: reduced ? 1 : 0, // dots fly in
       ambient: 1, // random districts blink (hero)
-      kurigram: 0, // origin highlighted in red
-      route: 0, // Kurigram to Dhaka line
       dhaka: 0, // Dhaka label
       lit: 0, // districts online, wave from Dhaka
       pulses: 0, // services travelling from Dhaka
@@ -281,7 +278,6 @@ export class Atlas {
     const asm = s.assemble;
     this.hover = this.reduced && asm < 1 ? -1 : this.districtAt(mx, my);
     const hover = this.hover;
-    const kur = s.kurigram;
     const tw = this.reduced ? 0 : 1;
 
     const buckets = this.buckets;
@@ -317,11 +313,7 @@ export class Atlas {
       const fl = this.flash[k];
       const hv = k === hover ? 1 : 0;
       let a = 0.13 + tw * 0.045 * Math.sin(this.t * 1.4 + this.ph[i] * 6.283) + lit * 0.42 + fl * 0.5 + hv * 0.32 + g * 0.55;
-      let c = 0;
-      if (k === KURIGRAM && kur > 0.04) {
-        c = 2;
-        a = Math.max(a, 0.2 + kur * 0.75);
-      } else if (lit + fl + hv > 0.1) c = 1;
+      const c = lit + fl + hv > 0.1 ? 1 : 0;
       a *= e * s.alpha;
       if (a < 0.03) continue;
       const q = Math.min(LEVELS - 1, Math.round(a * (LEVELS - 1)));
@@ -353,10 +345,7 @@ export class Atlas {
       const lit = this.light[k];
       let col = COLORS[0];
       let a = 0.32 + lit * 0.55 + this.flash[k] * 0.5 + (k === hover ? 0.6 : 0);
-      if (k === KURIGRAM && kur > 0.04) {
-        col = COLORS[2];
-        a = Math.max(a, kur);
-      } else if (k === DHAKA) a = 0.95;
+      if (k === DHAKA) a = 0.95;
       else if (lit > 0.1 || k === hover) col = COLORS[1];
       ctx.fillStyle = `rgba(${col[0]},${col[1]},${col[2]},${Math.min(1, a * ga).toFixed(3)})`;
       ctx.beginPath();
@@ -377,17 +366,12 @@ export class Atlas {
       }
     }
 
-    this.drawRoute(ga);
     this.drawPulses(ga, dx0, dy0);
 
     ctx.font = `600 12.5px ${FONT}`;
     ctx.textBaseline = 'middle';
-    if (kur > 0.04) {
-      const [x, y] = this.project(HQ[KURIGRAM][0], HQ[KURIGRAM][1]);
-      this.label('Kurigram', x, y, COLORS[2], Math.min(1, kur * 1.4) * ga);
-    }
     if (s.dhaka > 0.04) this.label('Dhaka', dx0, dy0, COLORS[0], s.dhaka * ga, true);
-    if (hover >= 0 && hover !== KURIGRAM && !(hover === DHAKA && s.dhaka > 0.5)) {
+    if (hover >= 0 && !(hover === DHAKA && s.dhaka > 0.5)) {
       const [x, y] = this.project(HQ[hover][0], HQ[hover][1]);
       this.label(DISTRICTS[hover].name, x, y, COLORS[1], ga);
     }
@@ -426,38 +410,6 @@ export class Atlas {
     const nx = -(by - ay);
     const ny = bx - ax;
     return [ax, ay, mx + nx * bend, my + ny * bend, bx, by];
-  }
-
-  drawRoute(ga) {
-    const p = this.s.route;
-    if (p <= 0.002) return;
-    const { ctx } = this;
-    const [ax, ay, qx, qy, bx, by] = this.curve(KURIGRAM, DHAKA, 0.32);
-    const N = 72;
-    const end = Math.floor(N * p);
-    ctx.strokeStyle = `rgba(244,42,65,${(0.9 * ga).toFixed(3)})`;
-    ctx.lineWidth = 2;
-    ctx.lineCap = 'round';
-    ctx.setLineDash([2, 5]);
-    ctx.beginPath();
-    let hx = ax;
-    let hy = ay;
-    for (let i = 0; i <= end; i++) {
-      const t = i / N;
-      const u = 1 - t;
-      hx = u * u * ax + 2 * u * t * qx + t * t * bx;
-      hy = u * u * ay + 2 * u * t * qy + t * t * by;
-      if (i === 0) ctx.moveTo(hx, hy);
-      else ctx.lineTo(hx, hy);
-    }
-    ctx.stroke();
-    ctx.setLineDash([]);
-    if (p < 0.995) {
-      ctx.fillStyle = `rgba(244,42,65,${ga.toFixed(3)})`;
-      ctx.beginPath();
-      ctx.arc(hx, hy, 4, 0, 6.2832);
-      ctx.fill();
-    }
   }
 
   drawPulses(ga, dx0, dy0) {

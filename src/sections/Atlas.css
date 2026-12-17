@@ -337,15 +337,6 @@
   box-shadow: 0 0 0 4px rgba(111, 215, 168, 0.18);
 }
 
-.chapter--kurigram .chapter__place {
-  color: #ff8a97;
-}
-
-.chapter--kurigram .chapter__pin {
-  background: var(--sun);
-  box-shadow: 0 0 0 4px rgba(244, 42, 65, 0.22);
-}
-
 .chapter__title {
   margin-bottom: 22px;
   font-size: clamp(1.9rem, 3vw, 2.9rem);

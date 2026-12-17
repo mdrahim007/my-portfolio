@@ -56,7 +56,6 @@ export const DISTRICTS = [
 ].map(([name, lat, lon]) => ({ name, lat, lon }));
 
 export const DHAKA = DISTRICTS.findIndex((d) => d.name === 'Dhaka');
-export const KURIGRAM = DISTRICTS.findIndex((d) => d.name === 'Kurigram');
 
 // Map extent, with a little room around the outline.
 export const BOUNDS = { lon0: 87.95, lon1: 92.8, lat0: 20.55, lat1: 26.75 };

@@ -56,20 +56,6 @@ export const focus = [
 // Oldest first. `end: null` means current.
 export const roles = [
   {
-    id: 'chhinnamukul',
-    role: 'Data Entry Operator',
-    company: 'Chhinnamukul Bangladesh',
-    project: 'Basic Literacy Project (MOPME)',
-    start: '2018-07',
-    end: '2019-11',
-    summary:
-      'Managed precision data entry and quality control for the Basic Literacy Project (MOPME), from inputting records to verifying their accuracy.',
-    bullets: [
-      'Accurately entered and updated data into designated systems with high precision.',
-      'Performed quality checks on data to identify and correct errors.',
-    ],
-  },
-  {
     id: 'business-automation',
     role: 'Sr. Executive (Implementation & Support)',
     company: 'Business Automation Ltd.',
@@ -103,11 +89,8 @@ export const roles = [
   },
 ];
 
-export const education = [
-  { degree: 'Secondary School Certificate', short: 'SSC', school: 'Kurigram Govt. High School', year: 2016 },
-  { degree: 'Diploma in Engineering', short: 'Diploma', school: 'Kurigram Polytechnic Institute', year: 2020 },
-  { degree: 'B.Sc. in CSE', short: 'B.Sc. CSE', school: 'Asian University of Bangladesh', year: 2023 },
-];
+// Only the highest degree, without a year.
+export const education = [{ degree: 'B.Sc. in CSE', short: 'B.Sc. CSE', school: 'Asian University of Bangladesh' }];
 
 export const projects = [
   {
@@ -234,28 +217,15 @@ export const nav = [
 // The career, told on the map. Each chapter sets what the map shows.
 export const chapters = [
   {
-    id: 'kurigram',
-    years: '2016 – 2020',
-    place: 'Kurigram',
-    title: 'It started in Kurigram, in the far north.',
-    text:
-      'I finished school at Kurigram Govt. High School and went on to a Diploma in Engineering at Kurigram Polytechnic Institute. While I studied, my first job was precise data entry and quality checks for the government’s Basic Literacy Project.',
-    facts: [
-      ['SSC', 'Kurigram Govt. High School, 2016'],
-      ['Data Entry Operator', 'Chhinnamukul Bangladesh, 2018 – 2019'],
-      ['Diploma in Engineering', 'Kurigram Polytechnic Institute, 2020'],
-    ],
-  },
-  {
     id: 'portal',
     years: '2021 – 2023',
     place: 'Dhaka, then all 64 districts',
-    title: 'Then Dhaka, and a website for every district.',
+    title: 'From Dhaka, a website for every district.',
     text:
       'At Business Automation Ltd. I mentored the QA and support teams for a2i’s National Portal Framework, the standard platform behind government office websites in all 64 districts. We onboarded offices, tested every feature, trained officials and supported them around the clock.',
     facts: [
       ['Sr. Executive, Implementation & Support', 'Business Automation Ltd., 2021 – 2023'],
-      ['B.Sc. in CSE', 'Asian University of Bangladesh, 2023'],
+      ['B.Sc. in CSE', 'Asian University of Bangladesh'],
     ],
   },
   {
