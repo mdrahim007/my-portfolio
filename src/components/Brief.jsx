@@ -121,8 +121,16 @@ function Brief({ onOpenCV }) {
             <h3 className="rep__h">Decision needed</h3>
             <p className="rep__q">A short kick-off call, to see whether your project and I are a fit.</p>
             <p className="brief__acts">
-              {/* Closes first, then the page-level link handler scrolls to the invite. */}
-              <a className="btn btn--sm btn--mark" href="#kickoff" onClick={close}>
+              {/* Closes first, then the page-level link handler scrolls to the invite. Lenis has to
+                  run again before that: the dialog's own close event, which restarts it, comes later. */}
+              <a
+                className="btn btn--sm btn--mark"
+                href="#kickoff"
+                onClick={() => {
+                  close();
+                  getLenis()?.start();
+                }}
+              >
                 Book a kick-off
               </a>
               <button

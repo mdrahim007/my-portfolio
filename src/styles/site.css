@@ -801,6 +801,10 @@ html.motion .hero:not(.is-ready) .hero__open {
   gap: 14px;
 }
 
+.job__note {
+  margin: 0;
+}
+
 html.motion .job__b,
 html.motion .job__lede--b,
 html.motion .field__board,

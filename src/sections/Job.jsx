@@ -582,6 +582,7 @@ function Job() {
             <button className="btn btn--line btn--sm job__toggle" type="button">
               Tie them up
             </button>
+            <p className="note job__note">Example loose ends from a typical week.</p>
           </div>
         </header>
 

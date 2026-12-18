@@ -1,6 +1,6 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import { ScrollTrigger } from '../lib/site';
-import { projects, quote } from '../data/profile';
+import { projects, quote, work as copy } from '../data/profile';
 
 const STEPS = [
   ['overview', 'What it is'],
@@ -54,7 +54,7 @@ function Work() {
           <h2 id="work-title" className="h2">
             Delivered.
           </h2>
-          <p className="lead">Two national platforms I’ve coordinated or supported, and one product I built myself.</p>
+          <p className="lead">{copy.lede}</p>
         </header>
         <div className="reg">
           <div className="reg__cols" aria-hidden="true">

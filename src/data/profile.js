@@ -29,6 +29,16 @@ export const hero = {
   lede: 'For five years I’ve coordinated Bangladesh’s e-government platforms, from the first requirements workshop to the support desk that answers after launch.',
 };
 
+// Section headlines that state facts. Update them with the figures below.
+export const record = {
+  title: 'Five years, two national platforms.',
+  lede: 'Both built for a2i, the Bangladesh government’s digital transformation programme.',
+};
+
+export const work = {
+  lede: 'Two national platforms I’ve coordinated or supported, and one product I built myself.',
+};
+
 export const figures = [
   { id: 'years', label: 'Years in IT delivery', value: 5, suffix: '+', note: 'Implementation, support and coordination', status: 'Ongoing' },
   { id: 'team', label: 'Team members coordinated', value: 25, suffix: '+', note: 'Support, implementation, QA and call centre', status: 'Led' },

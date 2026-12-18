@@ -1,6 +1,6 @@
 import { memo, useLayoutEffect, useRef, useState } from 'react';
 import { gsap, clamp, fine, nowNum, reduced, ymLabel, ymNum } from '../lib/site';
-import { person, roles } from '../data/profile';
+import { person, record as copy, roles } from '../data/profile';
 
 const NOW = nowNum();
 const T0 = Math.floor(Math.min(...roles.map((r) => ymNum(r.start))));
@@ -100,12 +100,9 @@ function Record() {
       <div className="wrap">
         <header className="head">
           <h2 id="record-title" className="h2">
-            Five years, two national platforms.
+            {copy.title}
           </h2>
-          <p className="lead">
-            Both built for a2i, the Bangladesh government’s digital transformation programme. Pick a bar to see what the job
-            was.
-          </p>
+          <p className="lead">{copy.lede} Pick a bar to see what the job was.</p>
         </header>
 
         <div className="gantt" style={{ '--now': X(NOW).toFixed(4) }}>
