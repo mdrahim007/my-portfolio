@@ -1005,6 +1005,8 @@ html:not(.motion) .job__toggle {
 
 .it__t {
   font-weight: 620;
+  /* a visitor's loose end can be one long word */
+  overflow-wrap: anywhere;
 }
 
 .it__top {

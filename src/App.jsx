@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { ScrollTrigger, startLenis, useAnchorScroll } from './lib/site';
 import Bar from './sections/Bar';
 import Hero from './sections/Hero';
+import Job from './sections/Job';
 import Footer from './sections/Footer';
 import Brief from './components/Brief';
 import { CVModal } from './components/CVModal';
@@ -30,6 +31,7 @@ export default function App() {
       <Bar onOpenCV={openCV} />
       <main id="main">
         <Hero />
+        <Job />
       </main>
       <Footer />
       <Brief onOpenCV={openCV} />
