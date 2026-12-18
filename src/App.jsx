@@ -20,12 +20,28 @@ export default function App() {
   useEffect(() => startLenis(), []);
   useAnchorScroll();
 
-  // Pictures change heights as they load: measure the scroll positions again once they have.
+  // Pictures and the headline's font change heights as they load: measure the scroll positions
+  // again once both have. A shared link such as /#kickoff then lands on its section, now that
+  // the page has its final height (the browser's own jump happened before it did).
   useEffect(() => {
-    const refresh = () => ScrollTrigger.refresh();
-    if (document.readyState === 'complete') refresh();
-    else window.addEventListener('load', refresh, { once: true });
-    return () => window.removeEventListener('load', refresh);
+    let alive = true;
+    const loaded = new Promise((done) => {
+      if (document.readyState === 'complete') done();
+      else window.addEventListener('load', done, { once: true });
+    });
+    Promise.all([loaded, document.fonts?.ready]).then(() =>
+      requestAnimationFrame(() => {
+        if (!alive) return;
+        ScrollTrigger.refresh();
+        const id = decodeURIComponent(window.location.hash.slice(1));
+        const target = id && document.getElementById(id);
+        // The page's scroll-padding keeps the section clear of the bar; Lenis follows native scrolls.
+        if (target) target.scrollIntoView();
+      }),
+    );
+    return () => {
+      alive = false;
+    };
   }, []);
 
   return (
