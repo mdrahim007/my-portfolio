@@ -16,53 +16,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#2238e0" />
   <script>
-    // Lets CSS hide what the arrival animation reveals (only when motion is allowed).
+    // "js": the app replaces the plain-text page below. "motion": lets CSS hide what the
+    // arrival animation reveals (only when motion is allowed).
+    document.documentElement.classList.add('js');
     if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
   </script>
-  <title>Md. Abdur Rahim | Project Coordinator</title>
+  <style>
+    /* The plain-text page is for crawlers and browsers without JavaScript. */
+    .js .static-page { display: none; }
+    .static-page { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem; line-height: 1.55; }
+  </style>
 
-  <!-- SEO -->
-  <meta name="description"
-    content="Official portfolio of Md. Abdur Rahim, an IT Project Coordinator specializing in national-scale digital transformations and enterprise support ecosystems." />
-  <meta name="author" content="Md. Abdur Rahim" />
-
-  <!-- JSON-LD Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org/",
-    "@type": "Person",
-    "name": "Md. Abdur Rahim",
-    "alternateName": "M A Rahim",
-    "jobTitle": "Project Coordinator",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "IT Service Management (ITSM)"
-    },
-    "url": "https://mdrahim.com",
-    "sameAs": [
-      "https://www.linkedin.com/in/abrahim007"
-    ]
-  }
-  </script>
-
-  <!-- Open Graph (LinkedIn, Facebook, WhatsApp) -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://mdrahim.com" />
-  <meta property="og:title" content="Md. Abdur Rahim | Project Coordinator" />
-  <meta property="og:description"
-    content="Bridging complex IT infrastructure and seamless software delivery. View my projects, impact, and professional journey." />
-  <meta property="og:image" content="https://mdrahim.com/md_abdur_rahim_og.jpg" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Md. Abdur Rahim | Project Coordinator" />
-  <meta name="twitter:description"
-    content="Bridging complex IT infrastructure and seamless software delivery. View my projects, impact, and professional journey." />
-  <meta name="twitter:image" content="https://mdrahim.com/md_abdur_rahim_og.jpg" />
+  <!-- Title, description, link previews and structured data: built from src/data/profile.js (vite.config.js). -->
+  <!-- seo:head -->
 </head>
 
 <body>
-  <div id="root"></div>
+  <div id="root"><!-- seo:static --></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>
 

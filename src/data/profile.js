@@ -14,12 +14,26 @@ export const person = {
   whatsapp: 'https://wa.me/8801722108281',
   linkedin: 'https://www.linkedin.com/in/abrahim007',
   linkedinLabel: 'linkedin.com/in/abrahim007',
+  github: 'https://github.com/mdrahim007',
   location: 'Dhaka, Bangladesh',
   now: { project: 'myGov ITSM', client: 'a2i' },
   // What he's looking for next. On a promotion, change these two lines.
   openTo: 'project coordination and management roles',
   nextRole: 'Coordination or management',
   strengths: ['IT project management', 'business analysis', 'requirement gathering', 'ITSM and operations', 'team leadership'],
+};
+
+// How search engines and link previews describe the site. The page title and description are
+// built from person.name, person.title and person.location, plus `does` below, so a promotion
+// only needs person.title changed.
+export const seo = {
+  site: 'https://mdrahim.com',
+  does: 'coordinating a2i’s national e-government platforms from requirements to ITSM support',
+  // Other ways people write the name, so a search for any of them leads here.
+  alsoKnownAs: ['Abdur Rahim', 'Md Abdur Rahim', 'MD Rahim', 'M A Rahim'],
+  // The picture link previews show (1200 × 630), and the portrait search engines can show.
+  image: { src: '/og.jpg', w: 1200, h: 630 },
+  photo: '/portrait@2x.webp',
 };
 
 // The first screen. Each headline line is fitted to the same width, so keep it to four short lines.
