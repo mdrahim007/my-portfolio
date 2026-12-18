@@ -2432,14 +2432,28 @@ html:not(.motion) .it__own {
   border-bottom: 1.5px solid var(--ink);
 }
 
-.direct a {
+.direct a,
+.direct button {
   display: flex;
+  width: 100%;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 2px 16px;
   padding: 15px 0;
   border-top: 1.5px solid var(--ink);
   text-decoration: none;
+}
+
+/* The CV row opens the CV window, so it is a button that looks like the links above it. */
+.direct button {
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  cursor: pointer;
 }
 
 .direct span {
@@ -2451,7 +2465,8 @@ html:not(.motion) .it__own {
   transition: transform 0.25s var(--ease);
 }
 
-.direct a:hover b {
+.direct a:hover b,
+.direct button:hover b {
   transform: translateX(-6px);
 }
 
@@ -2575,6 +2590,14 @@ html:not(.motion) .it__own {
   font-weight: 650;
 }
 
+.invite__msg a {
+  color: inherit;
+}
+
+.invite__sent:focus {
+  outline: none;
+}
+
 .invite__sent {
   position: absolute;
   inset: 0;
@@ -2594,6 +2617,8 @@ html:not(.motion) .it__own {
 .invite.is-sent .invite__sent {
   opacity: 1;
   visibility: visible;
+  /* visible at once, so it can take focus as it fades in */
+  transition: opacity 0.35s, visibility 0s;
 }
 
 .invite__sent svg {

@@ -7,6 +7,7 @@ import Record from './sections/Record';
 import Method from './sections/Method';
 import Work from './sections/Work';
 import About from './sections/About';
+import Kickoff from './sections/Kickoff';
 import Footer from './sections/Footer';
 import Brief from './components/Brief';
 import { CVModal } from './components/CVModal';
@@ -40,6 +41,7 @@ export default function App() {
         <Method />
         <Work />
         <About />
+        <Kickoff onOpenCV={openCV} />
       </main>
       <Footer />
       <Brief onOpenCV={openCV} />
