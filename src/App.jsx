@@ -1,47 +1,34 @@
-import { useCallback, useState } from 'react';
-import { useButtonFill, useLenis } from './lib/motion';
-import Nav from './sections/Nav';
-import Atlas from './sections/Atlas';
-import Numbers from './sections/Numbers';
-import Work from './sections/Work';
-import Method from './sections/Method';
-import Toolkit from './sections/Toolkit';
-import Quote from './sections/Quote';
-import About from './sections/About';
-import Contact from './sections/Contact';
+import { useCallback, useEffect, useState } from 'react';
+import { ScrollTrigger, startLenis, useAnchorScroll } from './lib/site';
+import Bar from './sections/Bar';
 import Footer from './sections/Footer';
-import Cursor from './components/Cursor';
 import { CVModal } from './components/CVModal';
-import { WhatsAppButton } from './components/BackToTop';
 
 export default function App() {
-  useLenis();
-  useButtonFill();
   const [cvOpen, setCvOpen] = useState(false);
   const openCV = useCallback(() => setCvOpen(true), []);
   const closeCV = useCallback(() => setCvOpen(false), []);
 
+  useEffect(() => startLenis(), []);
+  useAnchorScroll();
+
+  // Pictures change heights as they load: measure the scroll positions again once they have.
+  useEffect(() => {
+    const refresh = () => ScrollTrigger.refresh();
+    if (document.readyState === 'complete') refresh();
+    else window.addEventListener('load', refresh, { once: true });
+    return () => window.removeEventListener('load', refresh);
+  }, []);
+
   return (
     <>
-      <a className="skip-link" href="#main">
+      <a className="skip" href="#main">
         Skip to content
       </a>
-      <Nav onOpenCV={openCV} />
-      <main id="main">
-        <Atlas onOpenCV={openCV} />
-        <Numbers />
-        <Work />
-        <Method />
-        <Toolkit />
-        <Quote />
-        <About />
-        <Contact />
-      </main>
+      <Bar onOpenCV={openCV} />
+      <main id="main" />
       <Footer />
       <CVModal open={cvOpen} onClose={closeCV} />
-      <WhatsAppButton />
-      <Cursor />
-      <div className="grain" aria-hidden="true" />
     </>
   );
 }
