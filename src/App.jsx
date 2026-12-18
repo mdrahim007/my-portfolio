@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useState } from 'react';
 import { ScrollTrigger, startLenis, useAnchorScroll } from './lib/site';
 import Bar from './sections/Bar';
+import Hero from './sections/Hero';
 import Footer from './sections/Footer';
+import Brief from './components/Brief';
 import { CVModal } from './components/CVModal';
 
 export default function App() {
@@ -26,8 +28,11 @@ export default function App() {
         Skip to content
       </a>
       <Bar onOpenCV={openCV} />
-      <main id="main" />
+      <main id="main">
+        <Hero />
+      </main>
       <Footer />
+      <Brief onOpenCV={openCV} />
       <CVModal open={cvOpen} onClose={closeCV} />
     </>
   );

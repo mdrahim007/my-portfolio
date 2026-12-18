@@ -16,6 +16,17 @@ export const person = {
   linkedinLabel: 'linkedin.com/in/abrahim007',
   location: 'Dhaka, Bangladesh',
   now: { project: 'myGov ITSM', client: 'a2i' },
+  // What he's looking for next. On a promotion, change these two lines.
+  openTo: 'project coordination and management roles',
+  nextRole: 'Coordination or management',
+  strengths: ['IT project management', 'business analysis', 'requirement gathering', 'ITSM and operations', 'team leadership'],
+};
+
+// The first screen. Each headline line is fitted to the same width, so keep it to four short lines.
+export const hero = {
+  where: 'on a2i’s myGov, based in Dhaka',
+  headline: ['Abdur Rahim', 'keeps national', 'platforms', 'on track.'],
+  lede: 'For five years I’ve coordinated Bangladesh’s e-government platforms, from the first requirements workshop to the support desk that answers after launch.',
 };
 
 export const figures = [
