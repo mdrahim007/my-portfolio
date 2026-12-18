@@ -9,7 +9,7 @@ const HOURS = Array.from({ length: H1 - H0 + 1 }, (_, i) => H0 + i);
 export default function Week() {
   const ref = useRef(null);
   const [pick, setPick] = useState({ id: 'plan', di: 0 });
-  const first = useRef(true);
+  const shown = useRef(pick); // the meeting on screen: only a new pick animates
   const meet = MEETS.find((m) => m.id === pick.id);
 
   // A live "now" line, in Dhaka time.
@@ -55,10 +55,8 @@ export default function Week() {
 
   // The details of a newly picked meeting arrive line by line.
   useLayoutEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return undefined;
-    }
+    if (shown.current === pick) return undefined;
+    shown.current = pick;
     if (reduced) return undefined;
     const box = ref.current.querySelector('.meet');
     const tween = gsap.fromTo(box.children, { autoAlpha: 0, y: 8 }, { autoAlpha: 1, y: 0, duration: 0.35, stagger: 0.05, ease: 'power2.out' });

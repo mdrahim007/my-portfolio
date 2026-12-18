@@ -38,7 +38,6 @@ function Kickoff({ onOpenCV }) {
     const { name, value } = e.target;
     setValues((v) => ({ ...v, [name]: value }));
     if (errors[name]) setErrors((x) => ({ ...x, [name]: undefined }));
-    if (status === 'failed') setStatus('idle');
   };
 
   const submit = async (e) => {
@@ -48,6 +47,7 @@ function Kickoff({ onOpenCV }) {
     const first = ORDER.find((k) => found[k]);
     setErrors(found);
     if (first) {
+      setStatus('idle');
       formRef.current.elements[first].focus();
       return;
     }
@@ -58,7 +58,8 @@ function Kickoff({ onOpenCV }) {
       setStatus('sent');
       setValues(EMPTY);
       prefilled.current = '';
-    } catch {
+    } catch (err) {
+      console.warn('The kick-off invite could not be sent.', err);
       setStatus('failed');
     } finally {
       busy.current = false;
@@ -81,7 +82,7 @@ function Kickoff({ onOpenCV }) {
         value={values[name]}
         onChange={change}
         aria-invalid={errors[name] ? true : undefined}
-        aria-describedby={errors[name] ? 'invite-msg' : undefined}
+        aria-describedby={errors[name] ? `invite-err-${name}` : undefined}
         {...props}
       />
     </label>
@@ -159,13 +160,21 @@ function Kickoff({ onOpenCV }) {
               </button>
               <p className="invite__msg" id="invite-msg" role="status">
                 {firstError}
-                {status === 'failed' && (
+                {!firstError && status === 'failed' && (
                   <>
                     The invite couldn’t be sent. Email me at <a href={`mailto:${person.email}`}>{person.email}</a>.
                   </>
                 )}
               </p>
             </div>
+          </div>
+          {/* Each field's own error, read with the field. The line by the button shows the first. */}
+          <div hidden>
+            {ORDER.map((k) => (
+              <span key={k} id={`invite-err-${k}`}>
+                {errors[k]}
+              </span>
+            ))}
           </div>
           <div className="invite__sent" tabIndex={-1} aria-hidden={!sent}>
             <svg viewBox="0 0 64 64" aria-hidden="true">

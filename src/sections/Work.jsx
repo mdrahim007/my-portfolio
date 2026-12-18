@@ -35,14 +35,12 @@ function Shot({ p }) {
 /** Delivered: a register of handovers, one open at a time, and the project director's sign-off. */
 function Work() {
   const [open, setOpen] = useState(0);
-  const first = useRef(true);
+  const measured = useRef(open); // the row open when the scroll positions were last measured
 
   // Opening a row changes the page's height: measure the scroll positions again after it settles.
   useEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return undefined;
-    }
+    if (measured.current === open) return undefined;
+    measured.current = open;
     const t = setTimeout(() => ScrollTrigger.refresh(), 560);
     return () => clearTimeout(t);
   }, [open]);

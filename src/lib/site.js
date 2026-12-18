@@ -64,11 +64,17 @@ export function useAnchorScroll() {
     const onClick = (e) => {
       const a = e.target.closest?.('a[href^="#"]');
       if (!a || a.classList.contains('skip') || e.defaultPrevented) return;
-      const id = a.getAttribute('href');
-      const el = id === '#top' ? null : document.querySelector(id);
-      if (id !== '#top' && !el) return;
+      const href = a.getAttribute('href');
+      const el = document.getElementById(href.slice(1));
+      if (!el) return;
       e.preventDefault();
-      scrollToTarget(el ?? 0);
+      scrollToTarget(href === '#top' ? 0 : el);
+      // The address names the section, so it can be copied and shared. The top needs none.
+      const { pathname, search } = window.location;
+      window.history.replaceState(null, '', href === '#top' ? pathname + search : href);
+      // Keyboard users carry on from the section they jumped to, not from the link.
+      if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+      el.focus({ preventScroll: true });
     };
     document.addEventListener('click', onClick);
     return () => document.removeEventListener('click', onClick);

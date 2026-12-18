@@ -22,7 +22,7 @@ const Tick = () => (
 function Record() {
   const ref = useRef(null);
   const [sel, setSel] = useState(roles.length - 1);
-  const first = useRef(true);
+  const shown = useRef(sel); // the role on screen: only a new pick animates
   const role = roles[sel];
 
   useLayoutEffect(() => {
@@ -81,10 +81,8 @@ function Record() {
 
   // A newly picked role arrives line by line.
   useLayoutEffect(() => {
-    if (first.current) {
-      first.current = false;
-      return undefined;
-    }
+    if (shown.current === sel) return undefined;
+    shown.current = sel;
     if (reduced) return undefined;
     const box = ref.current.querySelector('.role');
     const tween = gsap.fromTo(
@@ -134,7 +132,7 @@ function Record() {
                     className={`gbar${r.end ? '' : ' gbar--now'}`}
                     type="button"
                     aria-pressed={i === sel}
-                    aria-label={`${r.role}, ${r.company}, ${span(r)}`}
+                    aria-label={`${projectName(r)}: ${r.role}, ${r.company}, ${span(r)}`}
                     style={{
                       '--s': X(ymNum(r.start)).toFixed(4),
                       '--e': (r.end ? X(ymNum(r.end) + 1 / 12) : X(NOW)).toFixed(4),

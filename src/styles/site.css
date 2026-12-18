@@ -75,6 +75,11 @@ p {
   border-radius: 6px;
 }
 
+/* A section takes focus after an in-page link only so the next Tab starts there. */
+main > section[tabindex='-1']:focus {
+  outline: none;
+}
+
 .sr-only {
   position: absolute;
   width: 1px;

@@ -11,6 +11,10 @@ describe('cleanText', () => {
   it('keeps markup as plain text', () => {
     expect(cleanText('<b>hi</b>')).toBe('<b>hi</b>');
   });
+  it('never cuts an emoji in half at the limit', () => {
+    expect(cleanText('a'.repeat(59) + '😀😀')).toBe('a'.repeat(59) + '😀');
+    expect(cleanText('a'.repeat(59) + '👩‍💻 more')).toBe('a'.repeat(59) + '👩‍💻');
+  });
 });
 
 describe('pickLane', () => {

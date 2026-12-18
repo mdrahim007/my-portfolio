@@ -5,6 +5,7 @@ import { education, figures, person, roles, tools } from '../data/profile';
 /** The 30-second brief: the status report he writes for leadership, written about himself. */
 function Brief({ onOpenCV }) {
   const ref = useRef(null);
+  const cvNext = useRef(false); // "View CV" was picked: the CV window opens once the brief has closed
 
   useEffect(() => {
     const brief = ref.current;
@@ -24,7 +25,14 @@ function Brief({ onOpenCV }) {
         );
       }
     };
-    const onClose = () => getLenis()?.start();
+    // The page scrolls again when the brief closes, unless the CV window takes its place:
+    // that keeps scrolling off and turns it back on when it closes.
+    const onClose = () => {
+      if (cvNext.current) {
+        cvNext.current = false;
+        onOpenCV();
+      } else getLenis()?.start();
+    };
     const off = onOpenBrief(open);
     brief.addEventListener('close', onClose);
     return () => {
@@ -33,7 +41,7 @@ function Brief({ onOpenCV }) {
       brief.removeEventListener('close', onClose);
       if (brief.open) brief.close();
     };
-  }, []);
+  }, [onOpenCV]);
 
   const close = () => ref.current?.close();
   const asOf = dhaka({ day: 'numeric', month: 'short', year: 'numeric' }).format(new Date());
@@ -137,8 +145,8 @@ function Brief({ onOpenCV }) {
                 className="btn btn--sm"
                 type="button"
                 onClick={() => {
+                  cvNext.current = true;
                   close();
-                  onOpenCV();
                 }}
               >
                 View CV

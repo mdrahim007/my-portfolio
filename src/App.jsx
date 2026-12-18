@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { ScrollTrigger, startLenis, useAnchorScroll } from './lib/site';
+import { sectionId } from './lib/hash';
 import Bar from './sections/Bar';
 import Hero from './sections/Hero';
 import Job from './sections/Job';
@@ -33,10 +34,14 @@ export default function App() {
       requestAnimationFrame(() => {
         if (!alive) return;
         ScrollTrigger.refresh();
-        const id = decodeURIComponent(window.location.hash.slice(1));
+        const id = sectionId(window.location.hash);
         const target = id && document.getElementById(id);
-        // The page's scroll-padding keeps the section clear of the bar; Lenis follows native scrolls.
-        if (target) target.scrollIntoView();
+        if (target) {
+          // A link from the old site shows the new section's address.
+          if (`#${id}` !== window.location.hash) window.history.replaceState(null, '', `#${id}`);
+          // The page's scroll-padding keeps the section clear of the bar; Lenis follows native scrolls.
+          target.scrollIntoView();
+        }
       }),
     );
     return () => {

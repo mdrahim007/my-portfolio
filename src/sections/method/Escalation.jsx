@@ -6,7 +6,7 @@ import { ESC_STATE, ESC_TIERS } from '../../data/examples';
 export default function Escalation() {
   const ref = useRef(null);
   const [v, setV] = useState(62);
-  const first = useRef(true);
+  const placed = useRef(null); // the clock value the ticket was last placed for
   const [, label, colour] = ESC_STATE.find(([at]) => v >= at);
   const on = [...ESC_TIERS].reverse().find((t) => v >= t.at);
 
@@ -20,8 +20,9 @@ export default function Escalation() {
       if (animate && !reduced) gsap.to(ticket, { y, duration: 0.45, ease: 'power3.out', overwrite: true });
       else gsap.set(ticket, { y });
     };
-    place(!first.current);
-    first.current = false;
+    // It glides only when the clock moves, not when the section first appears.
+    place(placed.current !== null && placed.current !== v);
+    placed.current = v;
     const still = () => place(false);
     window.addEventListener('resize', still);
     let alive = true;
@@ -29,6 +30,7 @@ export default function Escalation() {
     return () => {
       alive = false;
       window.removeEventListener('resize', still);
+      gsap.killTweensOf(ticket);
     };
   }, [v]);
 
