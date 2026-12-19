@@ -1,0 +1,1465 @@
+{
+  "version": "0.4",
+  "title": "Md. Abdur Rahim – profile",
+  "type": "page",
+  "page_settings": {
+    "hide_title": "yes"
+  },
+  "content": [
+    {
+      "id": "5a1000a",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "gap": "extended",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "20",
+          "bottom": "56",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "56",
+          "right": "16",
+          "bottom": "39",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FDFDFD"
+      },
+      "elements": [
+        {
+          "id": "5a10001",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 40,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5a10000",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://www.uysys.com/wp-content/uploads/2026/11/M-A-Rahim.png",
+                  "id": 22829,
+                  "size": "",
+                  "alt": "Md. Abdur Rahim",
+                  "source": "library"
+                },
+                "image_size": "large",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "image_border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "_background_background": "classic",
+                "_background_color": "#C9E7E5",
+                "_border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                }
+              },
+              "elements": []
+            }
+          ]
+        },
+        {
+          "id": "5a10009",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 60,
+            "_inline_size": null,
+            "content_position": "center",
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "0",
+              "bottom": "0",
+              "left": "32",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "5a10002",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><a href=\"https://www.uysys.com/uy-family/\">UY Family</a> / Md. Abdur Rahim</p>",
+                "text_color": "#87909D",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10003",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Md. Abdur Rahim",
+                "header_size": "h1",
+                "title_color": "#212B36",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 56
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.1
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10004",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Project Coordinator, UY Systems Ltd.",
+                "header_size": "p",
+                "title_color": "#058283",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 22
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 19
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10005",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Also Business Development Manager",
+                "header_size": "p",
+                "title_color": "#87909D",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "500",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10006",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Md. Abdur Rahim coordinates software, website and process projects at UY Systems Ltd. in Dhaka, Bangladesh. From December 2023 to October 2026 he coordinated a2i’s national myGov ITSM project, leading the support, implementation and call-centre QA teams behind it.</p>",
+                "text_color": "#606D75",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10007",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "button",
+              "settings": {
+                "text": "View full portfolio",
+                "link": {
+                  "url": "https://mdrahim.com/",
+                  "is_external": "on",
+                  "nofollow": "",
+                  "custom_attributes": "rel|me"
+                },
+                "_element_width": "auto",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#058283",
+                "button_text_color": "#FFFFFF",
+                "button_background_hover_background": "classic",
+                "button_background_hover_color": "#21333E",
+                "hover_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#058283",
+                "button_hover_border_color": "#21333E",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "28",
+                  "bottom": "15",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10008",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "button",
+              "settings": {
+                "text": "LinkedIn",
+                "link": {
+                  "url": "https://www.linkedin.com/in/abrahim007",
+                  "is_external": "on",
+                  "nofollow": "",
+                  "custom_attributes": "rel|me"
+                },
+                "_element_width": "auto",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "button_text_color": "#058283",
+                "button_background_hover_background": "classic",
+                "button_background_hover_color": "#058283",
+                "hover_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#058283",
+                "button_hover_border_color": "#058283",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "28",
+                  "bottom": "15",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a10017",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "gap": "extended",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "padding": {
+          "unit": "px",
+          "top": "56",
+          "right": "20",
+          "bottom": "56",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "39",
+          "right": "16",
+          "bottom": "39",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "5a10016",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5a1000b",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Now at UY Systems",
+                "header_size": "h2",
+                "title_color": "#212B36",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10015",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "no",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "-10",
+                  "bottom": "0",
+                  "left": "-10",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5a1000e",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 33.333,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#F6FAFA",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E3E9EC",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "32",
+                      "right": "32",
+                      "bottom": "32",
+                      "left": "32",
+                      "isLinked": true
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5a1000c",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "CMMI Development Maturity Level 3",
+                        "header_size": "h3",
+                        "title_color": "#212B36",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 21
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a1000d",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>He coordinated the full process of UY Systems’ renewed CMMI Development Maturity Level 3 appraisal.</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5a10011",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 33.333,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#F6FAFA",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E3E9EC",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "32",
+                      "right": "32",
+                      "bottom": "32",
+                      "left": "32",
+                      "isLinked": true
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5a1000f",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Software and website projects",
+                        "header_size": "h3",
+                        "title_color": "#212B36",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 21
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a10010",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>He coordinates UY Systems’ software development and website projects, keeping teams, timelines and stakeholders aligned from requirements to delivery.</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5a10014",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 33.333,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#F6FAFA",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E3E9EC",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "32",
+                      "right": "32",
+                      "bottom": "32",
+                      "left": "32",
+                      "isLinked": true
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5a10012",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Business development",
+                        "header_size": "h3",
+                        "title_color": "#212B36",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 21
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a10013",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>As Business Development Manager, he meets prospective clients on behalf of UY Systems to understand what they need and how the company can help.</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a10024",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "gap": "extended",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "padding": {
+          "unit": "px",
+          "top": "56",
+          "right": "20",
+          "bottom": "56",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "39",
+          "right": "16",
+          "bottom": "39",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FDFDFD"
+      },
+      "elements": [
+        {
+          "id": "5a10023",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5a10018",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Track record",
+                "header_size": "h2",
+                "title_color": "#212B36",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10022",
+              "elType": "section",
+              "isInner": true,
+              "settings": {
+                "gap": "no",
+                "margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "-10",
+                  "bottom": "0",
+                  "left": "-10",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5a1001d",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E3E9EC",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "32",
+                      "right": "32",
+                      "bottom": "32",
+                      "left": "32",
+                      "isLinked": true
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5a10019",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "myGov ITSM project, a2i",
+                        "header_size": "h3",
+                        "title_color": "#212B36",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 21
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a1001a",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Project Coordinator &amp; Support Manager</strong>, UY Systems Ltd. · Dec 2023 – Oct 2026</p>",
+                        "text_color": "#87909D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a1001b",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>He led the support, implementation and call-centre QA teams that brought government services online on the national myGov platform, trained the officials who process them, and kept every team within its service levels.</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a1001c",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><span style=\"color:#058283;font-weight:800;font-size:28px;\">25+</span> people coordinated across support, implementation and QA<br /><span style=\"color:#058283;font-weight:800;font-size:28px;\">99%</span> SLA compliance across support and call-centre teams</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.9
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "5a10021",
+                  "elType": "column",
+                  "isInner": true,
+                  "settings": {
+                    "_column_size": 50,
+                    "_inline_size": null,
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_border": "solid",
+                    "border_width": {
+                      "unit": "px",
+                      "top": "1",
+                      "right": "1",
+                      "bottom": "1",
+                      "left": "1",
+                      "isLinked": true
+                    },
+                    "border_color": "#E3E9EC",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "32",
+                      "right": "32",
+                      "bottom": "32",
+                      "left": "32",
+                      "isLinked": true
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "24",
+                      "right": "24",
+                      "bottom": "24",
+                      "left": "24",
+                      "isLinked": true
+                    },
+                    "margin": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5a1001e",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "National Portal Framework, a2i",
+                        "header_size": "h3",
+                        "title_color": "#212B36",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 24
+                        },
+                        "typography_font_size_mobile": {
+                          "unit": "px",
+                          "size": 21
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a1001f",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Sr. Executive (Implementation &amp; Support)</strong>, Business Automation Ltd. · Mar 2021 – Nov 2023</p>",
+                        "text_color": "#87909D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5a10020",
+                      "elType": "widget",
+                      "isInner": false,
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>He mentored the QA and support teams that onboarded government offices onto the national portal network, trained officials to run their own sites and supported them around the clock.</p>",
+                        "text_color": "#606D75",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Public Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a1002d",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "gap": "extended",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "padding": {
+          "unit": "px",
+          "top": "48",
+          "right": "20",
+          "bottom": "56",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "34",
+          "right": "16",
+          "bottom": "39",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF"
+      },
+      "elements": [
+        {
+          "id": "5a1002c",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5a10025",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "Strengths",
+                "header_size": "h2",
+                "title_color": "#212B36",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a1002b",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "icon-list",
+              "settings": {
+                "view": "inline",
+                "icon_list": [
+                  {
+                    "_id": "5a10026",
+                    "text": "IT project management",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "5a10027",
+                    "text": "Business analysis",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "5a10028",
+                    "text": "Requirement gathering",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "5a10029",
+                    "text": "ITSM and operations",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  },
+                  {
+                    "_id": "5a1002a",
+                    "text": "Team leadership",
+                    "selected_icon": {
+                      "value": "fas fa-check",
+                      "library": "fa-solid"
+                    }
+                  }
+                ],
+                "space_between": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "icon_color": "#058283",
+                "icon_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "text_color": "#21333E",
+                "text_indent": {
+                  "unit": "px",
+                  "size": 8
+                },
+                "icon_typography_typography": "custom",
+                "icon_typography_font_family": "Public Sans",
+                "icon_typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "icon_typography_font_weight": "500",
+                "icon_typography_line_height": {
+                  "unit": "em",
+                  "size": 1.6
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a10033",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "gap": "extended",
+        "content_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "64",
+          "left": "20",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "45",
+          "right": "16",
+          "bottom": "45",
+          "left": "16",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#EAF5F4"
+      },
+      "elements": [
+        {
+          "id": "5a10032",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100,
+            "_inline_size": null
+          },
+          "elements": [
+            {
+              "id": "5a1002e",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "heading",
+              "settings": {
+                "title": "More about his work",
+                "header_size": "h2",
+                "title_color": "#212B36",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 40
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a1002f",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Case studies, methods and his CV are on <a href=\"https://mdrahim.com/\" rel=\"me\">Md. Abdur Rahim’s portfolio</a>.</p>",
+                "text_color": "#606D75",
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 18
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10030",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "button",
+              "settings": {
+                "text": "Visit mdrahim.com",
+                "link": {
+                  "url": "https://mdrahim.com/",
+                  "is_external": "on",
+                  "nofollow": "",
+                  "custom_attributes": "rel|me"
+                },
+                "align": "center",
+                "_margin": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#058283",
+                "button_text_color": "#FFFFFF",
+                "button_background_hover_background": "classic",
+                "button_background_hover_color": "#21333E",
+                "hover_color": "#FFFFFF",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "2",
+                  "right": "2",
+                  "bottom": "2",
+                  "left": "2",
+                  "isLinked": true
+                },
+                "border_color": "#058283",
+                "button_hover_border_color": "#21333E",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "8",
+                  "bottom": "8",
+                  "left": "8",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "15",
+                  "right": "28",
+                  "bottom": "15",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "typography_typography": "custom",
+                "typography_font_family": "Public Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "600",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.2
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "5a10031",
+              "elType": "widget",
+              "isInner": false,
+              "widgetType": "html",
+              "settings": {
+                "html": "<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"ProfilePage\",\"@id\":\"https://www.uysys.com/uy-family/md-abdur-rahim/#profile\",\"url\":\"https://www.uysys.com/uy-family/md-abdur-rahim/\",\"name\":\"Md. Abdur Rahim – UY Systems Ltd.\",\"mainEntity\":{\"@type\":\"Person\",\"@id\":\"https://www.uysys.com/uy-family/md-abdur-rahim/#person\",\"name\":\"Md. Abdur Rahim\",\"alternateName\":[\"Abdur Rahim\",\"Md Abdur Rahim\",\"MD Rahim\",\"M A Rahim\"],\"jobTitle\":[\"Project Coordinator\",\"Business Development Manager\"],\"worksFor\":{\"@type\":\"Organization\",\"name\":\"UY Systems Ltd.\",\"url\":\"https://www.uysys.com/\"},\"image\":\"https://www.uysys.com/wp-content/uploads/2026/11/M-A-Rahim.png\",\"url\":\"https://mdrahim.com/\",\"sameAs\":[\"https://mdrahim.com/\",\"https://www.linkedin.com/in/abrahim007\",\"https://github.com/mdrahim007\"],\"knowsAbout\":[\"IT project management\",\"business analysis\",\"requirement gathering\",\"ITSM and operations\",\"team leadership\"],\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Dhaka\",\"addressCountry\":\"Bangladesh\"}}}</script>"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
