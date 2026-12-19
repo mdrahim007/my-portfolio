@@ -26,6 +26,9 @@ describe('headTags', () => {
     expect(head).toContain('<link rel="canonical" href="https://mdrahim.com/" />');
     expect(head).toContain('<meta property="og:url" content="https://mdrahim.com/" />');
   });
+  it('names the company profile page as the same person', () => {
+    expect(head).toContain('<link rel="me" href="https://www.uysys.com/uy-family/md-abdur-rahim/" />');
+  });
   it('gives link previews a full-size image at an absolute address', () => {
     expect(head).toContain('<meta property="og:image" content="https://mdrahim.com/og.jpg" />');
     expect(head).toContain('<meta property="og:image:width" content="1200" />');
@@ -46,6 +49,7 @@ describe('structuredData', () => {
     expect(p.jobTitle).toBe('Project Coordinator');
     expect(p.address).toMatchObject({ addressLocality: 'Dhaka', addressCountry: 'Bangladesh' });
     expect(p.sameAs).toContain('https://www.linkedin.com/in/abrahim007');
+    expect(p.sameAs).toContain('https://www.uysys.com/uy-family/md-abdur-rahim/');
   });
   it('names the current employer, the role without an end date', () => {
     expect(byType('Person').worksFor).toEqual({ '@type': 'Organization', name: 'UY Systems Ltd.' });
@@ -71,6 +75,11 @@ describe('staticPage', () => {
     expect(page).toContain('href="mailto:mdrahim.cse@gmail.com"');
     expect(page).toContain('href="https://www.linkedin.com/in/abrahim007"');
     expect(page).toContain('href="/cv/resume.html"');
+  });
+  it('shows myGov ITSM as ended and the role at UY Systems now', () => {
+    expect(page).toContain('myGov ITSM Project (a2i), Dec 2023 to Oct 2026.');
+    expect(page).toContain('<h3>Project Coordinator, also Business Development Manager, UY Systems Ltd.</h3>');
+    expect(page).toContain('CMMI appraisal and in-house projects, Nov 2026 to now.');
   });
   it('escapes text', () => {
     expect(staticPage(risky)).toContain('<h1>Ana &quot;A&quot; &lt;Lee&gt; &amp; Co</h1>');

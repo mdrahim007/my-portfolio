@@ -66,7 +66,7 @@ export function structuredData(profile, { today }) {
         worksFor: { '@type': 'Organization', name: current.company },
         alumniOf: education.map((e) => ({ '@type': 'CollegeOrUniversity', name: e.school })),
         knowsAbout: person.strengths,
-        sameAs: [person.linkedin, person.github].filter(Boolean),
+        sameAs: [person.linkedin, person.github, person.companyPage].filter(Boolean),
       },
     ],
   };
@@ -83,7 +83,7 @@ export function headTags(profile, { today }) {
     meta('name', 'author', person.name),
     meta('name', 'robots', 'index, follow, max-image-preview:large'),
     `<link rel="canonical" href="${esc(home)}" />`,
-    ...[person.linkedin, person.github].filter(Boolean).map((u) => `<link rel="me" href="${esc(u)}" />`),
+    ...[person.linkedin, person.github, person.companyPage].filter(Boolean).map((u) => `<link rel="me" href="${esc(u)}" />`),
     meta('property', 'og:type', 'profile'),
     meta('property', 'og:site_name', person.name),
     meta('property', 'og:locale', 'en_GB'),

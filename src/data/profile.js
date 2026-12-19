@@ -7,7 +7,7 @@ export const person = {
   last: 'Rahim',
   title: 'Project Coordinator',
   intro:
-    'I coordinate national e-government platforms for a2i, from requirement gathering and rollout to the support that keeps them running after launch.',
+    'I coordinate software, website and process projects at UY Systems, after three years coordinating a2i’s national myGov ITSM project from requirements to live support.',
   email: 'mdrahim.cse@gmail.com',
   phone: '+880 1722-108281',
   phoneHref: 'tel:+8801722108281',
@@ -15,8 +15,10 @@ export const person = {
   linkedin: 'https://www.linkedin.com/in/abrahim007',
   linkedinLabel: 'linkedin.com/in/abrahim007',
   github: 'https://github.com/mdrahim007',
+  // His profile on the company site, linked both ways so search engines tie the two together.
+  companyPage: 'https://www.uysys.com/uy-family/md-abdur-rahim/',
   location: 'Dhaka, Bangladesh',
-  now: { project: 'myGov ITSM', client: 'a2i' },
+  now: { project: 'CMMI appraisal and in-house projects', client: 'UY Systems' },
   // What he's looking for next. On a promotion, change these two lines.
   openTo: 'project coordination and management roles',
   nextRole: 'Coordination or management',
@@ -28,7 +30,7 @@ export const person = {
 // only needs person.title changed.
 export const seo = {
   site: 'https://mdrahim.com',
-  does: 'coordinating a2i’s national e-government platforms from requirements to ITSM support',
+  does: 'coordinating software, website and process projects after three years on a2i’s myGov ITSM',
   // Other ways people write the name, so a search for any of them leads here.
   alsoKnownAs: ['Abdur Rahim', 'Md Abdur Rahim', 'MD Rahim', 'M A Rahim'],
   // The picture link previews show (1200 × 630), and the portrait search engines can show.
@@ -38,7 +40,7 @@ export const seo = {
 
 // The first screen. Each headline line is fitted to the same width, so keep it to four short lines.
 export const hero = {
-  where: 'on a2i’s myGov, based in Dhaka',
+  where: 'at UY Systems, based in Dhaka',
   headline: ['Abdur Rahim', 'keeps national', 'platforms', 'on track.'],
   lede: 'For five years I’ve coordinated Bangladesh’s e-government platforms, from the first requirements workshop to the support desk that answers after launch.',
 };
@@ -112,14 +114,29 @@ export const roles = [
     company: 'UY Systems Ltd.',
     project: 'myGov ITSM Project (a2i)',
     start: '2023-12',
-    end: null,
+    end: '2026-10',
     summary:
-      'Leading the support, implementation and call-centre QA teams for the national myGov ITSM project (a2i), from requirement gathering to live operations and training.',
+      'Led the support, implementation and call-centre QA teams for the national myGov ITSM project (a2i), from requirement gathering to live operations and training.',
     bullets: [
       'Led the support, implementation and call-centre QA teams, managing daily schedules and resources.',
       'Implemented the myGov system for government offices: configuration, user onboarding and live support.',
       'Built reporting that gives executives and government stakeholders accurate updates on team performance and project health.',
       'Kept support and call-centre teams within every client Service Level Agreement.',
+    ],
+  },
+  {
+    id: 'uy-systems-now',
+    role: 'Project Coordinator, also Business Development Manager',
+    company: 'UY Systems Ltd.',
+    project: 'CMMI appraisal and in-house projects',
+    start: '2026-11',
+    end: null,
+    summary:
+      'Coordinating UY Systems’ own projects since myGov ITSM ended: the renewed CMMI Development Maturity Level 3 appraisal and software and website projects, alongside business development.',
+    bullets: [
+      'Coordinated the full process of UY Systems’ renewed CMMI Development Maturity Level 3 appraisal.',
+      'Coordinate software development and website projects for UY Systems, from requirements to delivery.',
+      'As Business Development Manager, meet prospective clients to understand what they need.',
     ],
   },
 ];
@@ -138,13 +155,13 @@ export const projects = [
     media: { kind: 'browser', src: '/work-mygov.webp', w: 1600, h: 1255, alt: 'The myGov homepage, a single window for government services' },
     steps: {
       overview:
-        'The myGov platform, developed by a2i, turns manual government services into accessible digital ones. As the ITSM partner, my team manages the whole journey of bringing offline services online so citizens can use them from home.',
+        'The myGov platform, developed by a2i, turns manual government services into accessible digital ones. As the ITSM partner, my team managed the whole journey of bringing offline services online so citizens can use them from home.',
       challenge:
-        'Complex, offline government procedures have to be digitised accurately. We collect legacy data, map out a clear implementation plan, and make sure the new workflow works for both the public and government offices.',
+        'Complex, offline government procedures had to be digitised accurately. We collected legacy data, mapped out a clear implementation plan, and made sure the new workflow worked for both the public and government offices.',
       solution:
-        'I lead the end-to-end digitisation: my team gathers requirements from government offices, digitises services and validates them rigorously. Before launch we train officials on exactly how to process the new applications.',
+        'I led the end-to-end digitisation: my team gathered requirements from government offices, digitised services and validated them rigorously. Before launch we trained officials on exactly how to process the new applications.',
       impact:
-        'Citizens get services they can use from anywhere. After launch we keep supporting users and trained officials, and report feedback and insights to a2i so the platform keeps improving.',
+        'Citizens get services they can use from anywhere. After launch we kept supporting users and trained officials, and reported feedback and insights to a2i so the platform kept improving.',
     },
   },
   {

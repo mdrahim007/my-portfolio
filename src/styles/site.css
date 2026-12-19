@@ -1399,7 +1399,9 @@ html:not(.motion) .it__own {
 .gbar--now {
   border-radius: 8px 0 0 8px;
   background: var(--plan);
-  width: calc((var(--e) - var(--s)) * 100%);
+  /* at least 44px wide, still ending at today, so a role that started last month can be picked */
+  left: min(calc(var(--s) * 100%), calc(var(--e) * 100% - 44px));
+  width: max(calc((var(--e) - var(--s)) * 100%), 44px);
 }
 
 .gbar--now .live {
