@@ -120,6 +120,10 @@
               "settings": {
                 "editor": "<p><a href=\"https://www.uysys.com/uy-family/\">UY Family</a> / Md. Abdur Rahim</p>",
                 "text_color": "#87909D",
+                "paragraph_spacing": {
+                  "unit": "px",
+                  "size": 0
+                },
                 "typography_typography": "custom",
                 "typography_font_family": "Public Sans",
                 "typography_font_size": {
@@ -223,6 +227,10 @@
               "settings": {
                 "editor": "<p>Md. Abdur Rahim coordinates software, website and process projects at UY Systems Ltd. in Dhaka, Bangladesh. From December 2023 to October 2026 he coordinated a2i’s national myGov ITSM project, leading the support, implementation and call-centre QA teams behind it.</p>",
                 "text_color": "#606D75",
+                "paragraph_spacing": {
+                  "unit": "px",
+                  "size": 0
+                },
                 "typography_typography": "custom",
                 "typography_font_family": "Public Sans",
                 "typography_font_size": {
@@ -466,7 +474,7 @@
                   "elType": "column",
                   "isInner": true,
                   "settings": {
-                    "_column_size": 33.333,
+                    "_column_size": 33,
                     "_inline_size": null,
                     "background_background": "classic",
                     "background_color": "#F6FAFA",
@@ -549,6 +557,10 @@
                       "settings": {
                         "editor": "<p>He coordinated the full process of UY Systems’ renewed CMMI Development Maturity Level 3 appraisal.</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -570,7 +582,7 @@
                   "elType": "column",
                   "isInner": true,
                   "settings": {
-                    "_column_size": 33.333,
+                    "_column_size": 33,
                     "_inline_size": null,
                     "background_background": "classic",
                     "background_color": "#F6FAFA",
@@ -653,6 +665,10 @@
                       "settings": {
                         "editor": "<p>He coordinates UY Systems’ software development and website projects, keeping teams, timelines and stakeholders aligned from requirements to delivery.</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -674,7 +690,7 @@
                   "elType": "column",
                   "isInner": true,
                   "settings": {
-                    "_column_size": 33.333,
+                    "_column_size": 33,
                     "_inline_size": null,
                     "background_background": "classic",
                     "background_color": "#F6FAFA",
@@ -757,6 +773,10 @@
                       "settings": {
                         "editor": "<p>As Business Development Manager, he meets prospective clients on behalf of UY Systems to understand what they need and how the company can help.</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -949,6 +969,10 @@
                       "settings": {
                         "editor": "<p><strong>Project Coordinator &amp; Support Manager</strong>, UY Systems Ltd. · Dec 2023 – Oct 2026</p>",
                         "text_color": "#87909D",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -971,6 +995,10 @@
                       "settings": {
                         "editor": "<p>He led the support, implementation and call-centre QA teams that brought government services online on the national myGov platform, trained the officials who process them, and kept every team within its service levels.</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -991,8 +1019,12 @@
                       "isInner": false,
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p><span style=\"color:#058283;font-weight:800;font-size:28px;\">25+</span> people coordinated across support, implementation and QA<br /><span style=\"color:#058283;font-weight:800;font-size:28px;\">99%</span> SLA compliance across support and call-centre teams</p>",
+                        "editor": "<p><span style=\"color:#058283;font-weight:800;font-size:28px;\">25+</span> people coordinated<br /><span style=\"color:#058283;font-weight:800;font-size:28px;\">99%</span> SLA compliance</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -1097,6 +1129,10 @@
                       "settings": {
                         "editor": "<p><strong>Sr. Executive (Implementation &amp; Support)</strong>, Business Automation Ltd. · Mar 2021 – Nov 2023</p>",
                         "text_color": "#87909D",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -1119,6 +1155,10 @@
                       "settings": {
                         "editor": "<p>He mentored the QA and support teams that onboarded government offices onto the national portal network, trained officials to run their own sites and supported them around the clock.</p>",
                         "text_color": "#606D75",
+                        "paragraph_spacing": {
+                          "unit": "px",
+                          "size": 0
+                        },
                         "typography_typography": "custom",
                         "typography_font_family": "Public Sans",
                         "typography_font_size": {
@@ -1363,6 +1403,10 @@
               "settings": {
                 "editor": "<p>Case studies, methods and his CV are on <a href=\"https://mdrahim.com/\" rel=\"me\">Md. Abdur Rahim’s portfolio</a>.</p>",
                 "text_color": "#606D75",
+                "paragraph_spacing": {
+                  "unit": "px",
+                  "size": 0
+                },
                 "align": "center",
                 "typography_typography": "custom",
                 "typography_font_family": "Public Sans",

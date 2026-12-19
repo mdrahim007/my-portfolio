@@ -47,6 +47,19 @@ describe('the uysys.com profile page template', () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
+  it('gives every column a width Elementor has a class for', () => {
+    // Elementor styles columns by .elementor-col-<size>; any other size falls back to content width.
+    const sizes = [10, 11, 12, 14, 16, 20, 25, 30, 33, 40, 50, 60, 66, 70, 75, 80, 83, 90, 100];
+    const columns = all.filter((el) => el.elType === 'column');
+    expect(columns.map((c) => c.settings._column_size).filter((s) => !sizes.includes(s))).toEqual([]);
+  });
+
+  it('leaves the space between text blocks to the layout, not the theme’s paragraph margin', () => {
+    // The Neve theme puts 30px under every paragraph, on top of Elementor's 20px between widgets.
+    const texts = widgets.filter((w) => w.widgetType === 'text-editor');
+    expect(texts.filter((w) => w.settings.paragraph_spacing?.size !== 0)).toEqual([]);
+  });
+
   it('leads with Project Coordinator and names the additional role', () => {
     const h1 = headings.filter((h) => h.settings.header_size === 'h1');
     expect(h1).toHaveLength(1);

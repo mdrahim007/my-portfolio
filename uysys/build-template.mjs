@@ -54,7 +54,7 @@ const band = (columns, { background = C.page, top = 64, bottom = 64 } = {}) =>
 const heading = (title, { tag = 'h2', size = 40, mobile = 28, weight = 800, lh = 1.2, color = C.heading, align } = {}) =>
   widget('heading', { title, header_size: tag, title_color: color, ...(align ? { align } : {}), ...type('typography', { size, mobile, weight, lh }) });
 const text = (html, { size = 17, color = C.text, lh = 1.65, align } = {}) =>
-  widget('text-editor', { editor: html, text_color: color, ...(align ? { align } : {}), ...type('typography', { size, weight: 400, lh }) });
+  widget('text-editor', { editor: html, text_color: color, paragraph_spacing: px(0), ...(align ? { align } : {}), ...type('typography', { size, weight: 400, lh }) });
 const link = (url) => ({ url, is_external: 'on', nofollow: '', custom_attributes: 'rel|me' });
 const button = (label, url, { solid = true, align } = {}) =>
   widget('button', {
@@ -159,7 +159,7 @@ const now = band(
     column(100, [
       heading('Now at UY Systems'),
       section(
-        nowItems.map(([title, body]) => card(33.333, [heading(title, { tag: 'h3', size: 21, mobile: 19, weight: 700, lh: 1.3 }), text(`<p>${body}</p>`, { size: 16 })], '#F6FAFA')),
+        nowItems.map(([title, body]) => card(33, [heading(title, { tag: 'h3', size: 21, mobile: 19, weight: 700, lh: 1.3 }), text(`<p>${body}</p>`, { size: 16 })], '#F6FAFA')),
         { gap: 'no', margin: sides(0, -10, 0, -10) },
         true,
       ),
@@ -179,7 +179,7 @@ const record = band(
             heading('myGov ITSM project, a2i', { tag: 'h3', size: 24, mobile: 21, weight: 700, lh: 1.3 }),
             text('<p><strong>Project Coordinator &amp; Support Manager</strong>, UY Systems Ltd. · Dec 2023 – Oct 2026</p>', { size: 15, color: C.muted }),
             text('<p>He led the support, implementation and call-centre QA teams that brought government services online on the national myGov platform, trained the officials who process them, and kept every team within its service levels.</p>', { size: 16 }),
-            text(`<p>${figure('25+', 'people coordinated across support, implementation and QA')}<br />${figure('99%', 'SLA compliance across support and call-centre teams')}</p>`, { size: 15, lh: 1.9 }),
+            text(`<p>${figure('25+', 'people coordinated')}<br />${figure('99%', 'SLA compliance')}</p>`, { size: 15, lh: 1.9 }),
           ]),
           card(50, [
             heading('National Portal Framework, a2i', { tag: 'h3', size: 24, mobile: 21, weight: 700, lh: 1.3 }),
