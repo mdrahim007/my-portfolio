@@ -191,7 +191,7 @@ export const projects = [
     url: 'https://mywalletapp.online',
     urlLabel: 'mywalletapp.online',
     store: 'https://play.google.com/store/apps/details?id=com.mdrahim.mywallet',
-    media: { kind: 'browser', src: '/work-mywallet.webp', w: 1600, h: 1253, alt: 'The MyWallet website showing the app on a phone' },
+    media: { kind: 'browser', src: '/work-mywallet.webp?v=2', w: 1600, h: 1369, alt: 'The MyWallet website at mywalletapp.online: "Know your money. Keep it yours." beside the app on a phone' },
     steps: {
       overview:
         'MyWallet is a local-first Android app that manages your whole financial life with on-device AI, serverless cloud sync and an offline-first NoSQL database.',
