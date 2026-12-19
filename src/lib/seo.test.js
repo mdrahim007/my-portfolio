@@ -30,7 +30,7 @@ describe('headTags', () => {
     expect(head).toContain('<link rel="me" href="https://www.uysys.com/uy-family/md-abdur-rahim/" />');
   });
   it('gives link previews a full-size image at an absolute address', () => {
-    expect(head).toContain('<meta property="og:image" content="https://mdrahim.com/og.jpg" />');
+    expect(head).toContain('<meta property="og:image" content="https://mdrahim.com/og.jpg?v=2" />');
     expect(head).toContain('<meta property="og:image:width" content="1200" />');
     expect(head).toContain('<meta name="twitter:card" content="summary_large_image" />');
   });

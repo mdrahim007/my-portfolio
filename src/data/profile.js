@@ -34,7 +34,7 @@ export const seo = {
   // Other ways people write the name, so a search for any of them leads here.
   alsoKnownAs: ['Abdur Rahim', 'Md Abdur Rahim', 'MD Rahim', 'M A Rahim'],
   // The picture link previews show (1200 × 630), and the portrait search engines can show.
-  image: { src: '/og.jpg', w: 1200, h: 630 },
+  image: { src: '/og.jpg?v=2', w: 1200, h: 630 }, // bump v when the picture changes: link previews cache it by address
   photo: '/portrait@2x.webp',
 };
 
