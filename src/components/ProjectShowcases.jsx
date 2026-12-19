@@ -332,7 +332,7 @@ export const ProjectShowcases = () => {
                         defaultTab="OVERVIEW"
                         isReversed={false}
                         imageSrc="/MyWallet-Finance-App.webp"
-                        liveUrl="https://mywallet.mdrahim.com"
+                        liveUrl="https://mywalletapp.online"
                         playStoreUrl="https://play.google.com/store/apps/details?id=com.mdrahim.mywallet"
                         useIframe={true}
                         data={{

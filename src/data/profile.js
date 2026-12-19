@@ -188,8 +188,8 @@ export const projects = [
     title: 'MyWallet, a private finance assistant',
     client: 'Personal product, Android',
     role: 'Android Developer',
-    url: 'https://mywallet.mdrahim.com',
-    urlLabel: 'mywallet.mdrahim.com',
+    url: 'https://mywalletapp.online',
+    urlLabel: 'mywalletapp.online',
     store: 'https://play.google.com/store/apps/details?id=com.mdrahim.mywallet',
     media: { kind: 'browser', src: '/work-mywallet.webp', w: 1600, h: 1253, alt: 'The MyWallet website showing the app on a phone' },
     steps: {
