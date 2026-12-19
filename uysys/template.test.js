@@ -2,6 +2,8 @@
 // the agreed facts, the links to the portfolio, and the structured data.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import * as profile from '../src/data/profile.js';
+import { build } from './build-template.mjs';
 
 const PORTFOLIO = 'https://mdrahim.com/';
 const file = new URL('./md-abdur-rahim.elementor.json', import.meta.url);
@@ -35,8 +37,16 @@ const portfolioLinks = [
   ),
 ];
 
-const ldWidget = widgets.find((w) => w.widgetType === 'html' && /application\/ld\+json/.test(w.settings.html));
-const ld = ldWidget && JSON.parse(ldWidget.settings.html.match(/<script[^>]*>([\s\S]*?)<\/script>/)[1]);
+const ldOf = (t) => {
+  const w = walk(t.content).find((el) => el.widgetType === 'html' && /application\/ld\+json/.test(el.settings.html));
+  return w && JSON.parse(w.settings.html.match(/<script[^>]*>([\s\S]*?)<\/script>/)[1]);
+};
+const ld = ldOf(tpl);
+const textOfTemplate = (t) =>
+  walk(t.content)
+    .filter((el) => el.elType === 'widget')
+    .map(textOf)
+    .join(' ');
 
 describe('the uysys.com profile page template', () => {
   it('is an Elementor page export', () => {
@@ -100,5 +110,30 @@ describe('the uysys.com profile page template', () => {
       expect.arrayContaining([PORTFOLIO, 'https://www.linkedin.com/in/abrahim007', 'https://github.com/mdrahim007']),
     );
     expect(p.worksFor.name).toBe('UY Systems Ltd.');
+  });
+});
+
+// The title and dates live in src/data/profile.js; the page must follow them, not repeat them.
+describe('building the template from profile.js', () => {
+  it('takes the current title from the role that has no end date', () => {
+    const promoted = {
+      ...profile,
+      roles: [
+        ...profile.roles.map((r) => (r.end ? r : { ...r, end: '2027-05' })),
+        { id: 'pm', role: 'Project Manager', company: 'UY Systems Ltd.', project: 'In-house projects', start: '2027-06', end: null, summary: '', bullets: [] },
+      ],
+    };
+    const t = build(promoted);
+    expect(textOfTemplate(t)).toContain('Project Manager, UY Systems Ltd.');
+    expect(textOfTemplate(t)).not.toContain('Also Business Development Manager');
+    expect(ldOf(t).mainEntity.jobTitle).toEqual(['Project Manager']);
+  });
+
+  it('takes the track record dates from the roles', () => {
+    const corrected = { ...profile, roles: profile.roles.map((r) => (r.id === 'uy-systems' ? { ...r, end: '2026-08' } : r)) };
+    const words = textOfTemplate(build(corrected));
+    expect(words).toContain('Dec 2023 – Aug 2026');
+    expect(words).toContain('From December 2023 to August 2026');
+    expect(words).not.toContain('Oct 2026');
   });
 });
