@@ -301,7 +301,7 @@ main > section[tabindex='-1']:focus {
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--plan) url('/portrait.webp') 46% 9% / 250% auto no-repeat;
+  background: var(--plan) url('/face.webp') center / cover no-repeat;
   box-shadow: 0 0 0 1.5px var(--mark);
 }
 
@@ -635,9 +635,9 @@ main > section[tabindex='-1']:focus {
   display: flex;
   align-items: flex-end;
   height: min(88%, 760px);
-  max-width: 122%;
+  max-width: 106%; /* his folded arms reach the photo's left edge: keep them off the buttons */
   margin: 0;
-  aspect-ratio: 1006 / 1296;
+  aspect-ratio: 1202 / 1266;
   overflow: hidden;
 }
 
@@ -645,7 +645,6 @@ main > section[tabindex='-1']:focus {
   width: 100%;
   height: auto;
   max-width: none;
-  margin-bottom: -6.4%;
 }
 
 .hero__open {
@@ -2586,6 +2585,12 @@ html:not(.motion) .it__own {
 
 .invite__people span {
   flex-basis: 100%;
+}
+
+/* big enough to see his face */
+.invite__people .me {
+  width: 34px;
+  height: 34px;
 }
 
 .invite__foot {

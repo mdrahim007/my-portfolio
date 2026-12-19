@@ -10,7 +10,7 @@ function About() {
             className="about__p1"
             src="/about.webp"
             width="1100"
-            height="1278"
+            height="1277"
             alt={`${person.name} working at a laptop`}
             loading="lazy"
             decoding="async"

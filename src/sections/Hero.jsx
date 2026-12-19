@@ -421,9 +421,9 @@ function Hero() {
             <figure className="hero__me">
               <img
                 src="/portrait@2x.webp"
-                width="1006"
-                height="1360"
-                alt={`${person.name} speaking with a microphone`}
+                width="1202"
+                height="1266"
+                alt={`${person.name} in a navy blazer, arms folded`}
                 fetchPriority="high"
               />
             </figure>
