@@ -19,8 +19,8 @@ function About() {
             className="about__p2"
             src="/about-speaking.webp"
             width="1100"
-            height="1328"
-            alt={`${person.name} speaking at a training session`}
+            height="1327"
+            alt={`${person.name} giving a presentation with a microphone`}
             loading="lazy"
             decoding="async"
           />
